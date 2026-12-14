@@ -1,0 +1,6 @@
+{
+  "name": "Gen-z Library",
+  "description": "Interactive 3D walnut library conservatory with 720 volumes across 20 curated racks and an animated page-by-page book reader.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

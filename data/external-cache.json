@@ -1,0 +1,177 @@
+{
+  "science-0": {
+    "schemaVersion": 3,
+    "bookId": "science-0",
+    "source": "Wikipedia & Open Library",
+    "aboutBook": "A Brief History of Time: From the Big Bang to Black Holes is a book on cosmology by the physicist Stephen Hawking, first published in 1988.",
+    "publishedYear": "1988",
+    "authorName": "Stephen Hawking",
+    "authorBio": "Stephen William Hawking was an English theoretical astrophysicist, cosmologist, and author who was director of research at the Centre for Theoretical Cosmology at the University of Cambridge. Between 1979 and 2009, he was the Lucasian Professor of Mathematics at Cambridge, widely viewed as one of the most prestigious academic posts in the world.",
+    "summary": "A Brief History of Time: From the Big Bang to Black Holes is a book on cosmology by the physicist Stephen Hawking, first published in 1988.",
+    "sections": [
+      "A Brief History of Time: From the Big Bang to Black Holes is a book on cosmology by the physicist Stephen Hawking, first published in 1988.\nHawking writes in non-technical terms about the structure, origin, development and eventual fate of the universe. He talks about basic concepts like space and time, building blocks that make up the universe (such as quarks) and the fundamental forces that govern it (such as gravity).  He discusses two theories, general relativity and quan"
+    ],
+    "firstPublishYear": 1988,
+    "publishers": [
+      "Recorded Books",
+      "Audio Literature",
+      "Rowohlt Taschenbuch Verlag GmbH"
+    ],
+    "subjects": [
+      "Cosmologie",
+      "Temps (durée)",
+      "Espace-temps",
+      "Vulgarisation scientifique",
+      "Univers",
+      "Espace extraterrestre"
+    ],
+    "firstSentence": "Fᴜ̈ʀ ᴅɪᴇ ᴇʀsᴛᴇ Aᴜsɢᴀʙᴇ dieses Buches habe ich kein Vorwort geschrieben – das hat freundlicherweise damal Carl Sagan übernommen.",
+    "isbn": "9780553173253",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/A_Brief_History_of_Time",
+    "authorWikipediaUrl": "https://en.wikipedia.org/wiki/Stephen_Hawking",
+    "openLibraryUrl": "https://openlibrary.org/works/OL1892617W",
+    "fetchedAt": "2026-12-14T09:57:36.257Z"
+  },
+  "geography-0": {
+    "bookId": "geography-0",
+    "source": "Wikipedia & Open Library",
+    "summary": "Prisoners of Geography: Ten Maps That Tell You Everything You Need to Know About Global Politics is a 2015 non-fiction book about geopolitics by the British author and journalist Tim Marshall.",
+    "firstPublishYear": 2015,
+    "publishers": [
+      "Elliott & Thompson",
+      "imusti",
+      "Zahar"
+    ],
+    "subjects": [
+      "Geopolitics",
+      "World politics",
+      "nyt:travel=2015-12-13",
+      "New York Times bestseller",
+      "INTERNATIONAL RELATIONS",
+      "Geopolítica"
+    ],
+    "firstSentence": null,
+    "isbn": "1501121464",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Prisoners_of_Geography",
+    "openLibraryUrl": "https://openlibrary.org/works/OL20010115W",
+    "fetchedAt": "2026-12-12T14:58:12.871Z"
+  },
+  "comics-4": {
+    "bookId": "comics-4",
+    "source": "Wikipedia & Open Library",
+    "summary": "Naruto is a Japanese manga series written and illustrated by Masashi Kishimoto. It tells the story of Naruto Uzumaki, a young, socially isolated ninja who seeks recognition from his peers and dreams of becoming the Hokage, the leader of his village. The story is told in two parts: the first is set in Naruto's pre-teen years, and the second in his teens. The series is based on two one-shot manga by Kishimoto: Karakuri (1995), which earned Kishimoto an honorable mention in Shueisha's monthly Hop Step Award the following year, and Naruto (1997).",
+    "firstPublishYear": 2000,
+    "publishers": [
+      "Brand: Turtleback",
+      "Viz",
+      "Carlsen Verlag"
+    ],
+    "subjects": [
+      "Comics & graphic novels, east asian style, manga, fantasy",
+      "Ninja",
+      "Comic books, strips",
+      "Pariahs",
+      "Graphic novels",
+      "Fiction"
+    ],
+    "firstSentence": null,
+    "isbn": "9788416401932",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Naruto",
+    "openLibraryUrl": "https://openlibrary.org/works/OL8755980W",
+    "fetchedAt": "2026-12-12T15:26:54.068Z"
+  },
+  "maths-1": {
+    "schemaVersion": 3,
+    "bookId": "maths-1",
+    "source": "Wikipedia & Open Library",
+    "aboutBook": "Calculus on Manifolds: A Modern Approach to Classical Theorems of Advanced Calculus (1965) by Michael Spivak is a brief, rigorous, and modern textbook on multivariable calculus, differential forms, and integration on manifolds for advanced undergraduates.",
+    "publishedYear": "1967",
+    "authorName": "Michael Spivak",
+    "authorBio": "Michael David Spivak was an American mathematician specializing in differential geometry, an expositor of mathematics, and the founder of Publish-or-Perish Press. Spivak was the author of the five-volume A Comprehensive Introduction to Differential Geometry, which won the Leroy P. Steele Prize for expository writing in 1985.",
+    "summary": "Calculus on Manifolds: A Modern Approach to Classical Theorems of Advanced Calculus (1965) by Michael Spivak is a brief, rigorous, and modern textbook on multivariable calculus, differential forms, and integration on manifolds for advanced undergraduates.",
+    "sections": [
+      "Calculus on Manifolds: A Modern Approach to Classical Theorems of Advanced Calculus (1965) by Michael Spivak is a brief, rigorous, and modern textbook on multivariable calculus, differential forms, and integration on manifolds for advanced undergraduates.",
+      "Calculus on Manifolds is a brief monograph on  the theory of vector-valued functions of several real variables (f:ℝn↦ℝm) and differentiable manifolds in Euclidean space. In addition to extending the concepts of differentiation (including the inverse and implicit function theorems) and Riemann integration (including Fubini's theorem) to functions of several variables, the book treats the classical theorems of vector calculus, including those of Green, Gauss, and Stokes, in the",
+      "The cover of Calculus on Manifolds features snippets of a July 2, 1850 letter from Lord Kelvin to Sir George Stokes containing the first disclosure..."
+    ],
+    "firstPublishYear": 1967,
+    "publishers": [
+      "W.A.Benjamin",
+      "Publish or Perish",
+      "Publish or Perish, inc"
+    ],
+    "subjects": [
+      "Calculus",
+      "Calcul infinitésimal",
+      "Calculo diferencial integral",
+      "Calculo (matematica)",
+      "Analyse (wiskunde)",
+      "Analysis"
+    ],
+    "firstSentence": null,
+    "isbn": "9780805390186",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Calculus_on_Manifolds_(book)",
+    "authorWikipediaUrl": "https://en.wikipedia.org/wiki/Michael_Spivak",
+    "openLibraryUrl": "https://openlibrary.org/works/OL3169378W",
+    "fetchedAt": "2026-12-14T09:57:35.261Z"
+  },
+  "comics-0": {
+    "schemaVersion": 3,
+    "bookId": "comics-0",
+    "source": "Wikipedia & Open Library",
+    "aboutBook": "Watchmen is a comic book limited series created by the British creative team of writer Alan Moore, artist Dave Gibbons, and colorist John Higgins. It was published monthly by DC Comics in 1986 and 1987 before being collected in a single-volume edition in 1987. Watchmen originated from a story proposal Moore submitted to DC featuring superhero characters that the company had acquired from Charlton Comics. As Moore's proposed story would have left many of the characters unusable for future stories, managing editor Dick Giordano convinced Moore to create original characters instead.",
+    "publishedYear": "1986–1987 (Collected 1987)",
+    "authorName": "Alan Moore",
+    "authorBio": "Alan Moore is an English author known primarily for his work in comics including Watchmen, V for Vendetta, The Ballad of Halo Jones, Swamp Thing, Batman: The Killing Joke, Superman: Whatever Happened to the Man of Tomorrow?, and From Hell. He is widely recognised among his peers and critics as one of the best comic book writers in the English language. Moore has occasionally us",
+    "summary": "Watchmen is a comic book limited series created by the British creative team of writer Alan Moore, artist Dave Gibbons, and colorist John Higgins. It was published monthly by DC Comics in 1986 and 1987 before being collected in a single-volume edition in 1987. Watchmen originated from a story proposal Moore submitted to DC featuring superhero characters that the company had acquired from Charlton Comics. As Moore's proposed story would have left many of the characters unusable for future stories, managing editor Dick Giordano convinced Moore to create original characters instead.",
+    "sections": [
+      "Watchmen is a comic book limited series created by the British creative team of writer Alan Moore, artist Dave Gibbons, and colorist John Higgins. It was published monthly by DC Comics in 1986 and 1987 before being collected in a single-volume edition in 1987. Watchmen originated from a story proposal Moore submitted to DC featuring superhero characters that the company had acquired from Charlton Comics. As Moore's proposed story would have left many of the characters unusabl"
+    ],
+    "firstPublishYear": 1986,
+    "publishers": [
+      "ECC",
+      "Warner Books",
+      "dc"
+    ],
+    "subjects": [
+      "Watchmen (Comic strip)",
+      "Graphic novels",
+      "Comic books, strips",
+      "New York Times bestseller",
+      "nyt:paperback_graphic_books=2009-03-15",
+      "Comics & graphic novels, science fiction"
+    ],
+    "firstSentence": "From the Grand Comics Database",
+    "isbn": "0606357424",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Watchmen",
+    "authorWikipediaUrl": "https://en.wikipedia.org/wiki/Alan_Moore",
+    "openLibraryUrl": "https://openlibrary.org/works/OL2897798W",
+    "fetchedAt": "2026-12-14T09:57:35.576Z"
+  },
+  "civil-4": {
+    "schemaVersion": 5,
+    "bookId": "civil-4",
+    "source": "Open Library",
+    "aboutBook": "Strength of Materials is a 1120-page civil volume first published in 1989 (Laxmi Publications), authored by R. K. Bansal.",
+    "publishedYear": "1989",
+    "authorName": "R. K. Bansal",
+    "authorBio": "Authored and published under R. K. Bansal (Strength of Materials, 1989).",
+    "summary": "Strength of Materials is a 1120-page civil volume first published in 1989 (Laxmi Publications), authored by R. K. Bansal.",
+    "sections": [],
+    "firstPublishYear": 2015,
+    "publishers": [
+      "Mercury Learning & Information"
+    ],
+    "subjects": [
+      "Civil",
+      "Engineering Gallery",
+      "1120-page edition"
+    ],
+    "firstSentence": null,
+    "isbn": "9781944534288",
+    "wikipediaUrl": null,
+    "authorWikipediaUrl": null,
+    "openLibraryUrl": "https://openlibrary.org/works/OL36844308W",
+    "fetchedAt": "2026-12-14T09:58:44.019Z"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "myShelf": [
+    "maths-0",
+    "comics-0",
+    "science-0"
+  ],
+  "bookmarks": {
+    "maths-0": 14
+  },
+  "notes": {
+    "maths-0": "Review Euler identity proof and generalized Stokes theorem before exam."
+  },
+  "savedNotebooks": {
+    "maths-0": [
+      {
+        "id": "nb-seed-1",
+        "text": "Euler identity links e^(iπ) + 1 = 0 across exponential and trigonometric forms.",
+        "page": 14,
+        "category": "formula",
+        "pinned": true,
+        "createdAt": "2026-01-01T00:00:00.000Z"
+      }
+    ]
+  },
+  "progress": {
+    "science-6": 3
+  },
+  "readerFontPx": 16,
+  "readerZoom": 100,
+  "lastReadBookId": "science-6",
+  "quizStats": {
+    "completed": 0,
+    "totalCorrect": 0,
+    "totalAnswered": 0,
+    "bestAccuracy": 0,
+    "streak": 0
+  },
+  "helpTickets": []
+}

@@ -1,0 +1,2101 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gen-z Library — Realistic Library Racks</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="9c56d60d22420cb4===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'walnut-deep': '#3B2416',
+        'walnut-mid': '#5A3825',
+        'walnut-light': '#784E35',
+        'oak-ledge': '#8E6244',
+        'brass': '#B58938',
+        'brass-light': '#E6C98A',
+        'parchment': '#FAF6EC',
+        'parchment-edge': '#E8DFCA',
+        'light-primary': '#013A29',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#1F513F',
+        'light-on-primary-container': '#8FC2AB',
+        'light-secondary': '#A23E18',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FE8357',
+        'light-on-secondary-container': '#6F2000',
+        'light-tertiary': '#512422',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#6C3A37',
+        'light-on-tertiary-container': '#EAA6A1',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F8FAF5',
+        'light-on-background': '#191C1A',
+        'light-surface': '#F8FAF5',
+        'light-surface-dim': '#D8DBD6',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F2F4EF',
+        'light-surface-container': '#ECEFEA',
+        'light-surface-container-high': '#E7E9E4',
+        'light-surface-container-highest': '#E1E3DE',
+        'light-on-surface': '#191C1A',
+        'light-surface-variant': '#DCE5DE',
+        'light-on-surface-variant': '#404944',
+        'light-outline': '#717974',
+        'light-outline-variant': '#C0C9C2',
+        'light-inverse-surface': '#2E312E',
+        'light-inverse-on-surface': '#EFF1EC',
+        'light-inverse-primary': '#9ED2BA',
+        'dark-primary': '#9ED2BA',
+        'dark-on-primary': '#003828',
+        'dark-primary-container': '#1F513F',
+        'dark-on-primary-container': '#8FC2AB',
+        'dark-secondary': '#FFB59C',
+        'dark-on-secondary': '#5C1900',
+        'dark-secondary-container': '#852A03',
+        'dark-on-secondary-container': '#FFA080',
+        'dark-tertiary': '#FBB5B0',
+        'dark-on-tertiary': '#4F2321',
+        'dark-tertiary-container': '#6C3A37',
+        'dark-on-tertiary-container': '#EAA6A1',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#111412',
+        'dark-on-background': '#E1E3DE',
+        'dark-surface': '#111412',
+        'dark-surface-dim': '#111412',
+        'dark-surface-bright': '#373A37',
+        'dark-surface-container-lowest': '#0C0F0C',
+        'dark-surface-container-low': '#191C1A',
+        'dark-surface-container': '#1D201E',
+        'dark-surface-container-high': '#272B28',
+        'dark-surface-container-highest': '#323632',
+        'dark-on-surface': '#E1E3DE',
+        'dark-surface-variant': '#404944',
+        'dark-on-surface-variant': '#C0C9C2',
+        'dark-outline': '#8A938D',
+        'dark-outline-variant': '#404944',
+        'dark-inverse-surface': '#E1E3DE',
+        'dark-inverse-on-surface': '#2E312E',
+        'dark-inverse-primary': '#376854',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Fraunces"', 'sans-serif'],
+        'headline': ['"Fraunces"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'label': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'mono': ['"JetBrains Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '48px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'book-pull': '220ms',
+        'page-flip': '450ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'book-pull': '0ms',
+        'page-flip': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'book-pull': 'cubic-bezier(0.2, 0.8, 0.2, 1)',
+        'page-flip': 'cubic-bezier(0.4, 0, 0.2, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&amp;family=Plus+Jakarta+Sans:wght@400;600;700&amp;family=JetBrains+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+
+    /* Realistic walnut wood grain, specular finishing & 3D scroll depth */
+    .wood-case {
+      background:
+        radial-gradient(ellipse at 20% 0%, rgba(230, 201, 138, 0.14) 0%, transparent 55%),
+        repeating-linear-gradient(90deg, rgba(255,255,255,0.025) 0px, rgba(255,255,255,0.025) 2px, transparent 2px, transparent 9px),
+        linear-gradient(180deg, #523221 0%, #3B2416 65%, #2B1A0F 100%);
+      border: 1px solid rgba(230, 201, 138, 0.22);
+      box-shadow:
+        inset 0 2px 6px rgba(255, 224, 185, 0.18),
+        inset 0 -4px 12px rgba(0, 0, 0, 0.45),
+        0 18px 38px rgba(25, 28, 26, 0.22);
+      transition: transform 350ms cubic-bezier(0.22, 1, 0.36, 1), box-shadow 350ms ease;
+    }
+    .wood-case:hover {
+      box-shadow:
+        inset 0 2px 8px rgba(255, 224, 185, 0.24),
+        inset 0 -4px 12px rgba(0, 0, 0, 0.45),
+        0 24px 48px rgba(25, 28, 26, 0.28);
+    }
+    @keyframes hallOpen3D {
+      0% { transform: perspective(1400px) rotateX(4deg) translateY(12px); }
+      100% { transform: none; }
+    }
+    .animate-hall-open {
+      animation: hallOpen3D 280ms cubic-bezier(0.22, 1, 0.36, 1);
+      transform-origin: center top;
+    }
+    .rack-scroll-3d[data-scroll-active="true"] {
+      transform: perspective(1400px) rotateX(var(--scroll-tilt, 0deg));
+    }
+    .shelf-cavity {
+      background: linear-gradient(180deg, rgba(16, 9, 5, 0.84) 0%, rgba(42, 24, 14, 0.64) 42%, rgba(28, 16, 9, 0.88) 100%);
+      box-shadow: inset 0 12px 24px rgba(0, 0, 0, 0.62);
+    }
+    .shelf-ledge {
+      background: linear-gradient(180deg, #B5845E 0%, #7C5236 45%, #5A3825 100%);
+      box-shadow:
+        inset 0 1px 0 rgba(255, 232, 200, 0.42),
+        0 6px 14px rgba(0, 0, 0, 0.45);
+    }
+    .brass-plaque {
+      background: linear-gradient(135deg, #F0D99E 0%, #C69B45 50%, #8D6620 100%);
+      box-shadow: inset 0 1px 1px rgba(255, 255, 255, 0.55), 0 3px 8px rgba(0, 0, 0, 0.38);
+    }
+
+    /* Realistic book spine lighting & 3D pull-out animation */
+    .book-spine {
+      position: relative;
+      transform-origin: bottom center;
+      transform-style: preserve-3d;
+      transition: transform 240ms cubic-bezier(0.2, 0.8, 0.2, 1), box-shadow 240ms ease;
+      box-shadow:
+        inset 3px 0 6px rgba(255, 255, 255, 0.24),
+        inset -4px 0 8px rgba(0, 0, 0, 0.4),
+        3px 0 8px rgba(0, 0, 0, 0.45);
+    }
+    .book-spine::before {
+      content: "";
+      position: absolute;
+      top: 8px;
+      left: 3px;
+      right: 3px;
+      height: 2px;
+      background: rgba(230, 201, 138, 0.55);
+    }
+    .book-spine::after {
+      content: "";
+      position: absolute;
+      bottom: 10px;
+      left: 3px;
+      right: 3px;
+      height: 2px;
+      background: rgba(230, 201, 138, 0.45);
+    }
+    .book-spine:hover, .book-spine:focus-visible {
+      transform: translateY(-16px) translateZ(18px) rotateY(-8deg) scale(1.05);
+      box-shadow:
+        inset 3px 0 8px rgba(255, 255, 255, 0.34),
+        inset -4px 0 8px rgba(0, 0, 0, 0.35),
+        6px 16px 24px rgba(0, 0, 0, 0.6);
+      z-index: 20;
+    }
+    .book-spine.spotlight-pulse {
+      transform: translateY(-20px) translateZ(24px) rotateY(-10deg) scale(1.07);
+      outline: 3px solid #E6C98A;
+      box-shadow: 0 0 24px rgba(230, 201, 138, 0.85), 0 18px 28px rgba(0, 0, 0, 0.65);
+      z-index: 30;
+    }
+
+    /* 3D Cinematic Page Flip Reader Animations */
+    .book-cinema-desk {
+      background:
+        radial-gradient(ellipse at 50% 15%, rgba(230, 201, 138, 0.22) 0%, rgba(59, 36, 22, 0.92) 60%, #1F120B 100%),
+        #2B1A0F;
+      perspective: 2200px;
+    }
+    .book-hardcover {
+      background: linear-gradient(135deg, #2D180F 0%, #4B2E1E 50%, #24130B 100%);
+      padding: 10px 14px;
+      border-radius: 12px;
+      border: 1px solid rgba(230, 201, 138, 0.35);
+      box-shadow: 0 28px 60px rgba(0, 0, 0, 0.65), inset 0 1px 2px rgba(255, 232, 200, 0.22);
+      transform-style: preserve-3d;
+    }
+    .book-stage {
+      perspective: 2200px;
+      position: relative;
+      transform-style: preserve-3d;
+      box-shadow: -5px 0 0 #E7DEC8, -9px 0 0 #D6C8A8, 5px 0 0 #E7DEC8, 9px 0 0 #D6C8A8;
+    }
+    .book-spine-gutter {
+      pointer-events: none;
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      left: 50%;
+      width: 36px;
+      transform: translateX(-50%);
+      background: linear-gradient(90deg, rgba(43, 26, 15, 0) 0%, rgba(43, 26, 15, 0.14) 38%, rgba(25, 14, 8, 0.28) 50%, rgba(43, 26, 15, 0.14) 62%, rgba(43, 26, 15, 0) 100%);
+      z-index: 15;
+    }
+    .page-leaf-overlay {
+      pointer-events: none;
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      width: 50%;
+      background: linear-gradient(90deg, #F5EFE0 0%, #FAF6EC 75%, #EAE0C8 100%);
+      z-index: 25;
+      backface-visibility: hidden;
+    }
+    .page-leaf-next { left: 50%; transform-origin: left center; animation: leafTurnNext 620ms cubic-bezier(0.25, 0.8, 0.25, 1) forwards; }
+    .page-leaf-prev { left: 0; transform-origin: right center; animation: leafTurnPrev 620ms cubic-bezier(0.25, 0.8, 0.25, 1) forwards; }
+    @keyframes leafTurnNext {
+      0% { transform: rotateY(0deg); opacity: 0.96; box-shadow: -4px 8px 24px rgba(0,0,0,0.22); }
+      50% { transform: rotateY(-95deg) scaleY(1.02); opacity: 0.92; box-shadow: -20px 18px 40px rgba(0,0,0,0.45); }
+      100% { transform: rotateY(-180deg); opacity: 0; }
+    }
+    @keyframes leafTurnPrev {
+      0% { transform: rotateY(0deg); opacity: 0.96; box-shadow: 4px 8px 24px rgba(0,0,0,0.22); }
+      50% { transform: rotateY(95deg) scaleY(1.02); opacity: 0.92; box-shadow: 20px 18px 40px rgba(0,0,0,0.45); }
+      100% { transform: rotateY(180deg); opacity: 0; }
+    }
+    .page-sheet {
+      transition: transform 450ms cubic-bezier(0.4, 0, 0.2, 1), opacity 300ms ease;
+      transform-style: preserve-3d;
+    }
+    .page-flip-next {
+      animation: flipNext 450ms cubic-bezier(0.4, 0, 0.2, 1);
+    }
+    .page-flip-prev {
+      animation: flipPrev 450ms cubic-bezier(0.4, 0, 0.2, 1);
+    }
+    @keyframes flipNext {
+      0% { transform: rotateY(0deg); opacity: 1; }
+      45% { transform: rotateY(-38deg) scale(0.98); opacity: 0.72; }
+      100% { transform: rotateY(0deg); opacity: 1; }
+    }
+    @keyframes flipPrev {
+      0% { transform: rotateY(0deg); opacity: 1; }
+      45% { transform: rotateY(38deg) scale(0.98); opacity: 0.72; }
+      100% { transform: rotateY(0deg); opacity: 1; }
+    }
+    @keyframes comicPop {
+      0% { transform: scale(0.95) translateY(6px); opacity: 0; }
+      100% { transform: scale(1) translateY(0); opacity: 1; }
+    }
+    .comic-panel-anim {
+      animation: comicPop 380ms cubic-bezier(0.2, 0.8, 0.2, 1) forwards;
+    }
+    @keyframes floatBadge {
+      0%, 100% { transform: translateY(0px) rotate(-2deg); }
+      50% { transform: translateY(-4px) rotate(1deg); }
+    }
+    .comic-sfx-float {
+      animation: floatBadge 2.4s ease-in-out infinite;
+    }
+    .reader-spread-text { font-size: var(--reader-font-size, 16px); }
+    .reader-spread-text p, .reader-spread-text blockquote, .reader-spread-text code {
+      font-size: 1em !important;
+      line-height: 1.65 !important;
+    }
+    .reader-spread-text h3, .reader-spread-text h4 {
+      font-size: 1.25em !important;
+    }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body min-h-screen">
+
+  <div class="flex min-h-screen flex-col lg:flex-row">
+    <!-- Persistent Conservatory Sidebar -->
+    <aside class="w-full lg:w-64 shrink-0 border-b lg:border-b-0 lg:border-r border-light-outline-variant bg-light-surface-container-low p-gutter-lg flex flex-col gap-gutter-lg min-h-screen">
+      <!-- Brand -->
+      <div class="flex items-center justify-between gap-gutter-sm">
+        <a href="#top" class="flex items-center gap-gutter-sm">
+          <span class="flex h-10 w-10 items-center justify-center rounded-md bg-light-primary text-light-on-primary shadow-sm">
+            <span class="material-symbols-outlined text-headline-md">local_library</span>
+          </span>
+          <div>
+            <span data-design-text-token="headline-md" class="block font-headline text-headline-md text-light-on-surface leading-none">Gen-z Library</span>
+            <span data-design-text-token="label-sm" class="block font-label text-label-sm text-light-on-surface-variant">Conservatory Hall</span>
+          </div>
+        </a>
+      </div>
+
+      <!-- Library Views (Expanded Sidebar Options) -->
+      <nav aria-label="Library sections" class="flex flex-col gap-gutter-xs">
+        <span data-design-text-token="label-sm" class="px-gutter-sm pb-gutter-xs font-label text-label-sm uppercase tracking-wider text-light-on-surface-variant">Library Hall</span>
+        <button type="button" data-view="racks" class="nav-view-btn flex items-center justify-between rounded-md bg-light-primary px-gutter-md py-gutter-sm text-light-on-primary text-left">
+          <span class="flex items-center gap-gutter-sm">
+            <span class="material-symbols-outlined text-title-md">shelves</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">All Racks</span>
+          </span>
+          <span data-design-text-token="mono-sm" class="font-mono text-mono-sm opacity-90">720</span>
+        </button>
+        <button type="button" data-view="reading-room" class="nav-view-btn flex items-center justify-between rounded-md px-gutter-md py-gutter-sm text-light-on-surface hover:bg-light-surface-container text-left">
+          <span class="flex items-center gap-gutter-sm">
+            <span class="material-symbols-outlined text-title-md">menu_book</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Reading Room</span>
+          </span>
+          <span id="sidebar-reading-badge" data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-secondary">Active</span>
+        </button>
+        <button type="button" data-view="bookmarks" class="nav-view-btn flex items-center justify-between rounded-md px-gutter-md py-gutter-sm text-light-on-surface hover:bg-light-surface-container text-left">
+          <span class="flex items-center gap-gutter-sm">
+            <span class="material-symbols-outlined text-title-md">bookmark</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Bookmarks &amp; Notes</span>
+          </span>
+          <span id="sidebar-bookmark-count" data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant">0</span>
+        </button>
+        <button type="button" data-view="floor-map" class="nav-view-btn flex items-center justify-between rounded-md px-gutter-md py-gutter-sm text-light-on-surface hover:bg-light-surface-container text-left">
+          <span class="flex items-center gap-gutter-sm">
+            <span class="material-symbols-outlined text-title-md">map</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Floor Map</span>
+          </span>
+          <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant">20</span>
+        </button>
+        <button type="button" data-view="my-shelf" class="nav-view-btn flex items-center justify-between rounded-md px-gutter-md py-gutter-sm text-light-on-surface hover:bg-light-surface-container text-left">
+          <span class="flex items-center gap-gutter-sm">
+            <span class="material-symbols-outlined text-title-md">collections_bookmark</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">My Shelf</span>
+          </span>
+          <span id="sidebar-shelf-count" data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant">0</span>
+        </button>
+      </nav>
+
+      <!-- Genre Racks Filter -->
+      <nav aria-label="Rack genres" class="flex flex-col gap-gutter-xs border-t border-light-outline-variant pt-gutter-md">
+        <span data-design-text-token="label-sm" class="px-gutter-sm pb-gutter-xs font-label text-label-sm uppercase tracking-wider text-light-on-surface-variant">Genres &amp; Racks</span>
+        <div id="genre-sidebar-list" class="flex flex-col gap-gutter-xs"></div>
+      </nav>
+    </aside>
+
+    <!-- Main Reading Hall -->
+    <main id="top" class="hall-perspective animate-hall-open flex-1 min-w-0 p-gutter-lg lg:p-gutter-xl flex flex-col gap-gutter-lg max-w-7xl mx-auto w-full">
+      <!-- Architectural Header Banner -->
+      <section class="relative overflow-hidden rounded-xl border border-light-outline-variant bg-walnut-deep text-parchment shadow-md min-h-[208px] flex items-center">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrAWnvuZkZZioqPnxpl_XJtchKTmtzSN-jz-HDE1cR7lBtdLYlmqII0p4QEOWJyYCvKqutinWVwlrGGWWM84jhtJ943kTF1XvRT6J1dY4HxkoGUqlWb0-KRzvGRZL0LPhuVuGp7cy3luVv7PGzYWznLa6NCq9N-o3Bo3N6hOeH_Sj_Pd9FBZtlBIXcN_irbnsekVS0JPzisoPpaPqBhnszI_piwKusNTABYwrqb5sOFm9PEGGMU7mwb_j8XQqUq7vdLAEw" alt="Sunlit conservatory library bookshelves" class="absolute inset-0 h-full w-full object-cover opacity-45" data-stitch-original-src="55245a8a0ce15642===../../images/library_conservatory_hero.jpg">
+        <div class="relative z-10 w-full bg-gradient-to-r from-walnut-deep/95 via-walnut-deep/85 to-walnut-deep/45 p-gutter-lg lg:p-gutter-xl flex flex-col justify-center gap-gutter-sm">
+          <div class="flex flex-wrap lg:flex-nowrap items-end justify-between gap-gutter-md">
+            <div class="flex-1 min-w-0">
+              <h1 data-design-text-token="display-lg" class="font-display text-display-lg-mobile lg:text-display-lg text-parchment leading-tight">The Conservatory Racks</h1>
+              <p data-design-text-token="body-lg" class="font-body text-body-lg text-parchment-edge max-w-2xl mt-1">
+                Pull any volume from the walnut shelves to inspect its exact rack coordinates or open the animated page-by-page reader.
+              </p>
+            </div>
+            <!-- Searchbar Component -->
+            <form id="catalog-search-form" data-component-id="searchbar-standard" data-component-type="searchbar" data-component-variant="standard" role="search" class="flex w-full sm:w-80 shrink-0 items-center gap-gutter-sm rounded-full border border-parchment-edge/40 bg-light-surface-container-lowest text-light-on-surface px-gutter-md py-gutter-xs shadow-sm">
+              <input id="catalog-search-input" type="search" aria-label="Search library catalog" placeholder="Search title, author, or Rack..." class="w-full border-none bg-transparent font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:outline-none focus:ring-0">
+              <button type="submit" aria-label="Submit search" class="inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-light-primary text-light-on-primary">
+                <span class="material-symbols-outlined text-title-md">search</span>
+              </button>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      <!-- Toolbar: View Mode & Status -->
+      <section class="flex flex-wrap items-center justify-between gap-gutter-md rounded-lg border border-light-outline-variant bg-light-surface-container-low px-gutter-lg py-gutter-md">
+        <div class="flex items-center gap-gutter-md">
+          <span id="catalog-status" data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">92 volumes across 11 walnut racks</span>
+          <button type="button" id="reset-filter-btn" class="hidden rounded-full border border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-gutter-xs font-label text-label-sm text-light-primary hover:bg-light-surface-container">
+            Show all racks
+          </button>
+        </div>
+        <div class="flex items-center gap-gutter-sm">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Display:</span>
+          <div class="inline-flex rounded-md border border-light-outline-variant bg-light-surface-container-lowest p-gutter-xs gap-gutter-xs">
+            <button type="button" id="mode-racks-btn" class="rounded px-gutter-md py-gutter-xs font-label text-label-sm bg-light-primary text-light-on-primary">Wood Shelves</button>
+            <button type="button" id="mode-covers-btn" class="rounded px-gutter-md py-gutter-xs font-label text-label-sm text-light-on-surface hover:bg-light-surface-container">Folio Cards</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Dynamic Main Content Container -->
+      <div id="main-content-area" class="flex flex-col gap-gutter-xl"></div>
+    </main>
+  </div>
+
+  <!-- Book Action Inspector Modal (Read vs View Location in Rack) -->
+  <dialog id="book-action-dialog" data-component-id="modal-standard" data-component-type="modal" data-component-variant="standard" aria-labelledby="inspector-title" class="w-full max-w-lg rounded-xl border border-light-outline-variant bg-light-surface-container-lowest p-0 shadow-2xl text-light-on-surface backdrop:bg-light-on-surface/55">
+    <div class="p-gutter-lg flex flex-col gap-gutter-md">
+      <header class="flex items-start justify-between gap-gutter-md">
+        <div class="flex items-start gap-gutter-md">
+          <div id="inspector-spine-preview" class="h-20 w-8 shrink-0 rounded-sm border border-walnut-deep shadow-md"></div>
+          <div>
+            <span id="inspector-genre-badge" data-design-text-token="label-sm" class="inline-block rounded-full bg-light-surface-variant px-gutter-sm py-gutter-xs font-label text-label-sm text-light-on-surface-variant mb-gutter-xs">Genre</span>
+            <h2 id="inspector-title" data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">Book Title</h2>
+            <p id="inspector-author" data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Author · Pages</p>
+          </div>
+        </div>
+        <button type="button" id="close-inspector-btn" aria-label="Close dialog" class="inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-full hover:bg-light-surface-container">
+          <span class="material-symbols-outlined text-title-md">close</span>
+        </button>
+      </header>
+
+      <!-- Exact Rack Coordinate Card -->
+      <div class="rounded-lg border border-light-outline-variant bg-parchment p-gutter-md flex items-center justify-between gap-gutter-md">
+        <div class="flex items-center gap-gutter-sm">
+          <span class="material-symbols-outlined text-light-secondary">location_on</span>
+          <div>
+            <p data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Library Call Location</p>
+            <p id="inspector-location" data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface">Rack A · Shelf 1 · Spot 1</p>
+          </div>
+        </div>
+        <button type="button" id="inspector-save-shelf-btn" class="inline-flex items-center gap-gutter-xs rounded-md border border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-gutter-xs font-label text-label-sm text-light-on-surface hover:bg-light-surface-container">
+          <span class="material-symbols-outlined text-title-md">bookmark_add</span>
+          <span id="inspector-save-label">Save</span>
+        </button>
+      </div>
+
+      <p id="inspector-synopsis" data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant"></p>
+
+      <!-- Two Required Primary Actions: Read Book & View Location in Rack -->
+      <footer class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-sm pt-gutter-sm border-t border-light-outline-variant">
+        <button id="inspector-read-btn" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="inline-flex items-center justify-center gap-gutter-sm rounded-md bg-light-primary px-gutter-lg py-gutter-sm text-light-on-primary shadow-sm hover:bg-light-primary-container">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">menu_book</span>
+          <span data-design-text-token="label-lg" class="font-label text-label-lg">Read Book</span>
+        </button>
+        <button id="inspector-locate-btn" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" class="inline-flex items-center justify-center gap-gutter-sm rounded-md border border-light-outline-variant bg-light-surface-container-low px-gutter-lg py-gutter-sm text-light-on-surface hover:bg-light-surface-container">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">my_location</span>
+          <span data-design-text-token="label-lg" class="font-label text-label-lg">View Location in Rack</span>
+        </button>
+      </footer>
+    </div>
+  </dialog>
+
+  <!-- Animated Page-by-Page Book Reader Modal -->
+  <dialog id="book-reader-dialog" aria-labelledby="reader-book-title" class="w-full max-w-6xl rounded-xl border border-walnut-mid bg-walnut-deep p-0 shadow-2xl text-light-on-surface backdrop:bg-light-on-surface/75">
+    <div class="flex flex-col">
+      <!-- Reader Top Bar -->
+      <header class="flex flex-wrap items-center justify-between gap-gutter-md border-b border-walnut-light bg-walnut-deep px-gutter-lg py-gutter-md text-parchment">
+        <div class="flex items-center gap-gutter-md">
+          <button type="button" id="reader-toc-toggle" class="inline-flex items-center gap-gutter-xs rounded-md border border-parchment-edge/30 bg-walnut-mid px-gutter-md py-gutter-xs font-label text-label-sm text-parchment hover:bg-walnut-light">
+            <span class="material-symbols-outlined text-title-md">toc</span>
+            <span>Index</span>
+          </button>
+          <div>
+            <h2 id="reader-book-title" data-design-text-token="title-md" class="font-headline text-title-md text-parchment">Book Title</h2>
+            <p id="reader-book-meta" data-design-text-token="label-sm" class="font-label text-label-sm text-parchment-edge">Author · Genre · Rack</p>
+          </div>
+        </div>
+        <div class="flex flex-wrap items-center gap-gutter-sm">
+          <!-- Font Size Controls -->
+          <div class="flex items-center gap-1 rounded-md border border-parchment-edge/25 bg-walnut-mid px-gutter-xs py-0.5" role="group" aria-label="Font size">
+            <button type="button" onclick="adjustReaderFont(-2)" aria-label="Decrease font size" class="rounded px-1.5 py-0.5 font-label text-label-sm text-parchment hover:bg-walnut-light">A-</button>
+            <span id="reader-font-label" class="font-mono text-mono-sm text-parchment-edge px-1">16px</span>
+            <button type="button" onclick="adjustReaderFont(2)" aria-label="Increase font size" class="rounded px-1.5 py-0.5 font-label text-label-sm text-parchment hover:bg-walnut-light">A+</button>
+          </div>
+          <!-- Zoom Controls -->
+          <div class="flex items-center gap-1 rounded-md border border-parchment-edge/25 bg-walnut-mid px-gutter-xs py-0.5" role="group" aria-label="Page zoom">
+            <button type="button" onclick="adjustReaderZoom(-15)" aria-label="Zoom out" class="inline-flex items-center justify-center rounded px-1 py-0.5 text-parchment hover:bg-walnut-light">
+              <span class="material-symbols-outlined text-title-md">zoom_out</span>
+            </button>
+            <button type="button" onclick="resetReaderZoom()" id="reader-zoom-label" title="Reset zoom to 100%" class="font-mono text-mono-sm text-parchment-edge px-1 hover:text-parchment">100%</button>
+            <button type="button" onclick="adjustReaderZoom(15)" aria-label="Zoom in" class="inline-flex items-center justify-center rounded px-1 py-0.5 text-parchment hover:bg-walnut-light">
+              <span class="material-symbols-outlined text-title-md">zoom_in</span>
+            </button>
+          </div>
+          <div class="flex items-center gap-gutter-xs rounded-md bg-walnut-mid px-gutter-sm py-gutter-xs">
+            <label for="reader-jump-input" class="font-label text-label-sm text-parchment-edge">Page</label>
+            <input id="reader-jump-input" type="number" min="1" value="1" class="w-16 rounded border border-parchment-edge/30 bg-walnut-deep px-gutter-xs py-0.5 font-mono text-mono-sm text-parchment text-center">
+            <span id="reader-total-pages" class="font-mono text-mono-sm text-parchment-edge">/ 420</span>
+          </div>
+          <button type="button" id="reader-bookmark-btn" class="inline-flex items-center gap-gutter-xs rounded-md border border-parchment-edge/30 bg-walnut-mid px-gutter-md py-gutter-xs font-label text-label-sm text-parchment hover:bg-walnut-light">
+            <span class="material-symbols-outlined text-title-md">bookmark_add</span>
+            <span>Bookmark</span>
+          </button>
+          <button type="button" id="close-reader-btn" aria-label="Close reader" class="inline-flex h-9 w-9 items-center justify-center rounded-full bg-walnut-mid text-parchment hover:bg-walnut-light">
+            <span class="material-symbols-outlined text-title-md">close</span>
+          </button>
+        </div>
+      </header>
+
+      <!-- Open Book Spread Stage -->
+      <div class="book-cinema-desk relative flex flex-col lg:flex-row p-gutter-lg lg:p-gutter-xl gap-gutter-lg items-stretch">
+        <!-- Optional Index / Chapters Drawer -->
+        <aside id="reader-toc-panel" class="hidden w-full lg:w-64 shrink-0 rounded-lg border border-parchment-edge bg-parchment p-gutter-md text-light-on-surface shadow-inner">
+          <h3 data-design-text-token="title-md" class="font-headline text-title-md text-light-on-surface mb-gutter-sm">Chapters &amp; Index</h3>
+          <div id="reader-toc-list" class="flex flex-col gap-gutter-xs"></div>
+        </aside>
+
+        <!-- Two-Page Animated Book Spread -->
+        <div class="flex-1 overflow-auto max-h-[64vh] rounded-lg p-1">
+          <div class="book-hardcover">
+            <div id="reader-zoom-stage" class="book-stage reader-spread-text grid grid-cols-1 md:grid-cols-2 rounded-lg overflow-hidden shadow-2xl border border-walnut-deep bg-parchment-edge">
+              <div class="book-spine-gutter hidden md:block"></div>
+              <!-- Left Page -->
+              <div id="reader-left-page" class="page-sheet bg-parchment p-gutter-lg lg:p-gutter-xl border-b md:border-b-0 md:border-r border-parchment-edge min-h-[460px] flex flex-col justify-between text-light-on-surface">
+              </div>
+              <!-- Right Page -->
+              <div id="reader-right-page" class="page-sheet bg-parchment p-gutter-lg lg:p-gutter-xl min-h-[460px] flex flex-col justify-between text-light-on-surface">
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Page Turn Controls Footer -->
+      <footer class="flex items-center justify-between gap-gutter-md border-t border-walnut-light bg-walnut-deep px-gutter-lg py-gutter-md text-parchment">
+        <button type="button" id="reader-prev-btn" class="inline-flex items-center gap-gutter-sm rounded-md border border-parchment-edge/40 bg-walnut-mid px-gutter-lg py-gutter-sm font-label text-label-lg text-parchment hover:bg-walnut-light disabled:opacity-40">
+          <span class="material-symbols-outlined text-title-md">chevron_left</span>
+          <span>Previous Page</span>
+        </button>
+        <div class="flex items-center gap-gutter-md">
+          <span id="reader-spread-indicator" data-design-text-token="mono-sm" class="font-mono text-mono-sm text-parchment-edge">Pages 1 – 2</span>
+        </div>
+        <button type="button" id="reader-next-btn" class="inline-flex items-center gap-gutter-sm rounded-md bg-brass-light px-gutter-lg py-gutter-sm font-label text-label-lg text-walnut-deep hover:bg-brass disabled:opacity-40">
+          <span>Turn Page</span>
+          <span class="material-symbols-outlined text-title-md">chevron_right</span>
+        </button>
+      </footer>
+    </div>
+  </dialog>
+
+  <script data-stitch-original-script="a02d7cfcc2849945===../../images/comic_panel_cyber.jpg|||05c96d48d5e2800b===../../images/comic_panel_adventure.jpg">
+    // Complete Shelfie 11-Rack, 92-Book Library Database
+    const RACKS = [
+      {
+        id: 'comics', code: 'A', name: 'Comics & Manga', wing: 'West Atrium',
+        tagline: 'Panels, capes, and cliffhangers',
+        books: [
+          { title: 'Watchmen', author: 'Alan Moore', pages: 416, color: '#2F4858', spineText: '#FAF6EC' },
+          { title: 'Maus', author: 'Art Spiegelman', pages: 296, color: '#512422', spineText: '#FAF6EC' },
+          { title: 'Persepolis', author: 'Marjane Satrapi', pages: 344, color: '#1F513F', spineText: '#FAF6EC' },
+          { title: 'One Piece, Vol. 1', author: 'Eiichiro Oda', pages: 216, color: '#A23E18', spineText: '#FAF6EC' },
+          { title: 'Naruto, Vol. 1', author: 'Masashi Kishimoto', pages: 192, color: '#B58938', spineText: '#191C1A' },
+          { title: 'Batman: Year One', author: 'Frank Miller', pages: 144, color: '#2E312E', spineText: '#E6C98A' },
+          { title: 'Saga, Vol. 1', author: 'Brian K. Vaughan', pages: 168, color: '#376854', spineText: '#FAF6EC' },
+          { title: 'The Sandman: Preludes', author: 'Neil Gaiman', pages: 240, color: '#191C1A', spineText: '#E6C98A' },
+          { title: 'Death Note, Vol. 1', author: 'Tsugumi Ohba', pages: 200, color: '#3B2416', spineText: '#FAF6EC' },
+          { title: 'Attack on Titan, Vol. 1', author: 'Hajime Isayama', pages: 192, color: '#6C3A37', spineText: '#FAF6EC' },
+          { title: 'Calvin and Hobbes', author: 'Bill Watterson', pages: 480, color: '#822801', spineText: '#FAF6EC' },
+          { title: 'V for Vendetta', author: 'Alan Moore', pages: 296, color: '#5A3825', spineText: '#E6C98A' },
+          { title: 'Amar Chitra Katha', author: 'Anant Pai', pages: 224, color: '#A23E18', spineText: '#FAF6EC' },
+          { title: 'Spider-Man: Blue', author: 'Jeph Loeb', pages: 160, color: '#013A29', spineText: '#FAF6EC' },
+          { title: 'Akira, Vol. 1', author: 'Katsuhiro Otomo', pages: 364, color: '#512422', spineText: '#E6C98A' },
+          { title: 'Fullmetal Alchemist', author: 'Hiromu Arakawa', pages: 192, color: '#2F4858', spineText: '#FAF6EC' }
+        ]
+      },
+      {
+        id: 'science', code: 'B', name: 'Science', wing: 'North Conservatory',
+        tagline: 'How the universe actually works',
+        books: [
+          { title: 'A Brief History of Time', author: 'Stephen Hawking', pages: 256, color: '#1F513F', spineText: '#FAF6EC' },
+          { title: 'Cosmos', author: 'Carl Sagan', pages: 384, color: '#2F4858', spineText: '#E6C98A' },
+          { title: 'The Selfish Gene', author: 'Richard Dawkins', pages: 360, color: '#376854', spineText: '#FAF6EC' },
+          { title: "Surely You're Joking, Mr. Feynman!", author: 'Richard P. Feynman', pages: 350, color: '#A23E18', spineText: '#FAF6EC' },
+          { title: 'The Gene', author: 'Siddhartha Mukherjee', pages: 608, color: '#512422', spineText: '#FAF6EC' },
+          { title: 'Astrophysics for People in a Hurry', author: 'Neil deGrasse Tyson', pages: 224, color: '#191C1A', spineText: '#E6C98A' },
+          { title: 'On the Origin of Species', author: 'Charles Darwin', pages: 502, color: '#5A3825', spineText: '#FAF6EC' },
+          { title: 'Silent Spring', author: 'Rachel Carson', pages: 400, color: '#013A29', spineText: '#FAF6EC' },
+          { title: 'The Feynman Lectures on Physics', author: 'Richard P. Feynman', pages: 1552, color: '#6C3A37', spineText: '#E6C98A' },
+          { title: 'Concepts of Physics', author: 'H. C. Verma', pages: 936, color: '#3B2416', spineText: '#FAF6EC' },
+          { title: 'The Emperor of All Maladies', author: 'Siddhartha Mukherjee', pages: 592, color: '#822801', spineText: '#FAF6EC' },
+          { title: 'The Elegant Universe', author: 'Brian Greene', pages: 464, color: '#2F4858', spineText: '#FAF6EC' },
+          { title: 'Double Helix', author: 'James D. Watson', pages: 226, color: '#B58938', spineText: '#191C1A' },
+          { title: 'The Blind Watchmaker', author: 'Richard Dawkins', pages: 358, color: '#1F513F', spineText: '#E6C98A' },
+          { title: 'Six Easy Pieces', author: 'Richard P. Feynman', pages: 176, color: '#512422', spineText: '#FAF6EC' },
+          { title: 'Entangled Life', author: 'Merlin Sheldrake', pages: 368, color: '#013A29', spineText: '#FAF6EC' }
+        ]
+      },
+      {
+        id: 'maths', code: 'C', name: 'Mathematics', wing: 'East Conservatory',
+        tagline: 'Proofs, calculus, and pure structure',
+        books: [
+          { title: 'Higher Engineering Mathematics', author: 'B. S. Grewal', pages: 1140, color: '#013A29', spineText: '#E6C98A' },
+          { title: 'Calculus', author: 'Michael Spivak', pages: 680, color: '#512422', spineText: '#FAF6EC' },
+          { title: 'How to Solve It', author: 'George Pólya', pages: 264, color: '#B58938', spineText: '#191C1A' },
+          { title: "Fermat's Last Theorem", author: 'Simon Singh', pages: 368, color: '#2F4858', spineText: '#FAF6EC' },
+          { title: 'The Man Who Knew Infinity', author: 'Robert Kanigel', pages: 438, color: '#5A3825', spineText: '#FAF6EC' },
+          { title: 'Linear Algebra Done Right', author: 'Sheldon Axler', pages: 340, color: '#1F513F', spineText: '#FAF6EC' },
+          { title: 'Gödel, Escher, Bach', author: 'Douglas Hofstadter', pages: 777, color: '#A23E18', spineText: '#FAF6EC' },
+          { title: 'Introduction to Probability', author: 'Joseph K. Blitzstein', pages: 592, color: '#3B2416', spineText: '#E6C98A' },
+          { title: 'Principles of Math Analysis', author: 'Walter Rudin', pages: 342, color: '#191C1A', spineText: '#E6C98A' },
+          { title: 'Abstract Algebra', author: 'Dummit & Foote', pages: 944, color: '#6C3A37', spineText: '#FAF6EC' },
+          { title: 'Topology', author: 'James R. Munkres', pages: 552, color: '#2F4858', spineText: '#FAF6EC' },
+          { title: 'Discrete Mathematics', author: 'Kenneth H. Rosen', pages: 1072, color: '#013A29', spineText: '#FAF6EC' },
+          { title: 'Concrete Mathematics', author: 'Graham, Knuth & Patashnik', pages: 657, color: '#822801', spineText: '#FAF6EC' },
+          { title: 'Complex Analysis', author: 'Lars Ahlfors', pages: 331, color: '#376854', spineText: '#FAF6EC' },
+          { title: 'Number Theory', author: 'G. H. Hardy', pages: 620, color: '#512422', spineText: '#E6C98A' },
+          { title: 'Differential Equations', author: 'George F. Simmons', pages: 660, color: '#5A3825', spineText: '#FAF6EC' }
+        ]
+      },
+      {
+        id: 'cs', code: 'D', name: 'Computer Science', wing: 'Engineering Gallery', parent: 'engineering',
+        tagline: 'Algorithms, systems, and intelligence',
+        books: [
+          { title: 'Introduction to Algorithms', author: 'Thomas H. Cormen', pages: 1312, color: '#191C1A', spineText: '#E6C98A' },
+          { title: 'Clean Code', author: 'Robert C. Martin', pages: 464, color: '#013A29', spineText: '#FAF6EC' },
+          { title: 'The Pragmatic Programmer', author: 'Hunt & Thomas', pages: 352, color: '#A23E18', spineText: '#FAF6EC' },
+          { title: 'SICP', author: 'Abelson & Sussman', pages: 657, color: '#512422', spineText: '#FAF6EC' },
+          { title: 'Operating System Concepts', author: 'Abraham Silberschatz', pages: 976, color: '#2F4858', spineText: '#FAF6EC' },
+          { title: 'Computer Networks', author: 'Andrew S. Tanenbaum', pages: 960, color: '#376854', spineText: '#FAF6EC' },
+          { title: 'The C Programming Language', author: 'Kernighan & Ritchie', pages: 272, color: '#5A3825', spineText: '#E6C98A' },
+          { title: 'Designing Data-Intensive Apps', author: 'Martin Kleppmann', pages: 616, color: '#822801', spineText: '#FAF6EC' },
+          { title: 'AI: A Modern Approach', author: 'Russell & Norvig', pages: 1152, color: '#1F513F', spineText: '#FAF6EC' },
+          { title: 'Deep Learning', author: 'Ian Goodfellow', pages: 800, color: '#3B2416', spineText: '#FAF6EC' },
+          { title: 'Compilers: Dragon Book', author: 'Aho, Lam, Sethi, Ullman', pages: 1009, color: '#6C3A37', spineText: '#E6C98A' },
+          { title: 'Design Patterns', author: 'Gamma, Helm, Johnson', pages: 395, color: '#2F4858', spineText: '#FAF6EC' },
+          { title: 'Computer Architecture', author: 'Hennessy & Patterson', pages: 856, color: '#013A29', spineText: '#FAF6EC' },
+          { title: 'Database System Concepts', author: 'Silberschatz & Korth', pages: 1376, color: '#512422', spineText: '#FAF6EC' },
+          { title: 'Code: Hidden Language', author: 'Charles Petzold', pages: 400, color: '#B58938', spineText: '#191C1A' },
+          { title: 'Theory of Computation', author: 'Michael Sipser', pages: 480, color: '#191C1A', spineText: '#FAF6EC' }
+        ]
+      },
+      {
+        id: 'mechanical', code: 'E', name: 'Mechanical', wing: 'Engineering Gallery', parent: 'engineering',
+        tagline: 'Thermodynamics, kinematics, and design',
+        books: [
+          { title: 'Engineering Thermodynamics', author: 'P. K. Nag', pages: 840, color: '#822801', spineText: '#FAF6EC' },
+          { title: 'Theory of Machines', author: 'S. S. Rattan', pages: 760, color: '#3B2416', spineText: '#E6C98A' },
+          { title: "Shigley's Mechanical Design", author: 'Richard G. Budynas', pages: 1088, color: '#1F513F', spineText: '#FAF6EC' },
+          { title: 'Fluid Mechanics', author: 'Frank M. White', pages: 864, color: '#2F4858', spineText: '#FAF6EC' },
+          { title: 'Heat and Mass Transfer', author: 'Yunus A. Çengel', pages: 928, color: '#A23E18', spineText: '#FAF6EC' },
+          { title: 'Textbook of Machine Design', author: 'R. S. Khurmi', pages: 1250, color: '#512422', spineText: '#FAF6EC' },
+          { title: 'Engineering Mechanics', author: 'J. L. Meriam', pages: 736, color: '#013A29', spineText: '#E6C98A' },
+          { title: 'Manufacturing Science', author: 'Ghosh & Mallik', pages: 440, color: '#5A3825', spineText: '#FAF6EC' },
+          { title: 'Internal Combustion Engines', author: 'V. Ganesan', pages: 760, color: '#191C1A', spineText: '#E6C98A' },
+          { title: 'Mechanical Vibrations', author: 'S. S. Rao', pages: 1128, color: '#6C3A37', spineText: '#FAF6EC' },
+          { title: 'Finite Element Method', author: 'O. C. Zienkiewicz', pages: 752, color: '#2F4858', spineText: '#FAF6EC' },
+          { title: 'Refrigeration & Air Cond.', author: 'C. P. Arora', pages: 880, color: '#376854', spineText: '#FAF6EC' },
+          { title: 'Materials Science & Eng.', author: 'William D. Callister', pages: 992, color: '#B58938', spineText: '#191C1A' },
+          { title: 'Gas Dynamics', author: 'E. Rathakrishnan', pages: 540, color: '#3B2416', spineText: '#FAF6EC' },
+          { title: 'CAD/CAM Principles', author: 'Ibrahim Zeid', pages: 920, color: '#013A29', spineText: '#FAF6EC' },
+          { title: 'Robotics: Control & Sensing', author: 'Fu, Gonzalez & Lee', pages: 580, color: '#512422', spineText: '#FAF6EC' }
+        ]
+      },
+      {
+        id: 'electrical', code: 'F', name: 'Electrical', wing: 'Engineering Gallery', parent: 'engineering',
+        tagline: 'Power grids, machines, and control',
+        books: [
+          { title: 'Electrical Machinery', author: 'P. S. Bimbhra', pages: 980, color: '#B58938', spineText: '#191C1A' },
+          { title: 'Power System Analysis', author: 'John J. Grainger', pages: 784, color: '#013A29', spineText: '#FAF6EC' },
+          { title: 'Control Systems Engineering', author: 'Norman S. Nise', pages: 944, color: '#2F4858', spineText: '#FAF6EC' },
+          { title: 'Fundamentals of Electric Circuits', author: 'Charles K. Alexander', pages: 992, color: '#5A3825', spineText: '#FAF6EC' },
+          { title: 'Principles of Power System', author: 'V. K. Mehta', pages: 640, color: '#6C3A37', spineText: '#FAF6EC' },
+          { title: 'Modern Control Engineering', author: 'Katsuhiko Ogata', pages: 912, color: '#191C1A', spineText: '#E6C98A' },
+          { title: 'Power Electronics', author: 'Muhammad H. Rashid', pages: 1040, color: '#512422', spineText: '#FAF6EC' },
+          { title: 'Electric Machinery Fundamentals', author: 'Stephen J. Chapman', pages: 704, color: '#1F513F', spineText: '#FAF6EC' },
+          { title: 'High Voltage Engineering', author: 'M. S. Naidu', pages: 480, color: '#822801', spineText: '#FAF6EC' },
+          { title: 'Switchgear & Protection', author: 'Sunil S. Rao', pages: 960, color: '#3B2416', spineText: '#E6C98A' },
+          { title: 'Network Analysis', author: 'M. E. Van Valkenburg', pages: 592, color: '#2F4858', spineText: '#FAF6EC' },
+          { title: 'Electromagnetic Fields', author: 'Matthew Sadiku', pages: 896, color: '#A23E18', spineText: '#FAF6EC' },
+          { title: 'Smart Grid Fundamentals', author: 'James Momoh', pages: 240, color: '#376854', spineText: '#FAF6EC' },
+          { title: 'Electrical Measurements', author: 'A. K. Sawhney', pages: 1280, color: '#5A3825', spineText: '#E6C98A' },
+          { title: 'Linear Systems & Signals', author: 'B. P. Lathi', pages: 980, color: '#013A29', spineText: '#FAF6EC' },
+          { title: 'Power System Stability', author: 'Prabha Kundur', pages: 1176, color: '#191C1A', spineText: '#FAF6EC' }
+        ]
+      },
+      {
+        id: 'electronics', code: 'G', name: 'Electronics', wing: 'Engineering Gallery', parent: 'engineering',
+        tagline: 'Silicon, signals, and digital logic',
+        books: [
+          { title: 'Microelectronic Circuits', author: 'Sedra & Smith', pages: 1296, color: '#1F513F', spineText: '#E6C98A' },
+          { title: 'The Art of Electronics', author: 'Horowitz & Hill', pages: 1220, color: '#191C1A', spineText: '#FAF6EC' },
+          { title: 'Signals and Systems', author: 'Alan V. Oppenheim', pages: 957, color: '#512422', spineText: '#FAF6EC' },
+          { title: 'Digital Design', author: 'M. Morris Mano', pages: 672, color: '#376854', spineText: '#FAF6EC' },
+          { title: 'Electronic Devices & Circuits', author: 'Robert L. Boylestad', pages: 944, color: '#A23E18', spineText: '#FAF6EC' },
+          { title: 'Communication Systems', author: 'Simon Haykin', pages: 816, color: '#3B2416', spineText: '#FAF6EC' },
+          { title: 'CMOS VLSI Design', author: 'Weste & Harris', pages: 864, color: '#2F4858', spineText: '#FAF6EC' },
+          { title: 'Analog CMOS Integrated Circuits', author: 'Behzad Razavi', pages: 800, color: '#013A29', spineText: '#E6C98A' },
+          { title: 'Op-Amps & Linear ICs', author: 'Ramakant Gayakwad', pages: 560, color: '#5A3825', spineText: '#FAF6EC' },
+          { title: 'Digital Signal Processing', author: 'Proakis & Manolakis', pages: 1004, color: '#6C3A37', spineText: '#FAF6EC' },
+          { title: 'Semiconductor Physics', author: 'Donald A. Neamen', pages: 768, color: '#822801', spineText: '#FAF6EC' },
+          { title: 'Embedded Systems', author: 'Raj Kamal', pages: 688, color: '#B58938', spineText: '#191C1A' },
+          { title: '8051 Microcontroller', author: 'Muhammad Ali Mazidi', pages: 626, color: '#191C1A', spineText: '#E6C98A' },
+          { title: 'RF Microelectronics', author: 'Behzad Razavi', pages: 960, color: '#512422', spineText: '#FAF6EC' },
+          { title: 'Antenna Theory', author: 'Constantine Balanis', pages: 1104, color: '#2F4858', spineText: '#FAF6EC' },
+          { title: 'Microwave Engineering', author: 'David M. Pozar', pages: 752, color: '#1F513F', spineText: '#FAF6EC' }
+        ]
+      },
+      {
+        id: 'civil', code: 'H', name: 'Civil', wing: 'Engineering Gallery', parent: 'engineering',
+        tagline: 'Structures, soil, and infrastructure',
+        books: [
+          { title: 'Structural Analysis', author: 'R. C. Hibbeler', pages: 720, color: '#5A3825', spineText: '#E6C98A' },
+          { title: 'Soil Mechanics & Foundations', author: 'B. C. Punmia', pages: 940, color: '#3B2416', spineText: '#FAF6EC' },
+          { title: 'Surveying', author: 'B. C. Punmia', pages: 610, color: '#013A29', spineText: '#FAF6EC' },
+          { title: 'Reinforced Concrete Structures', author: 'N. Subramanian', pages: 880, color: '#2E312E', spineText: '#FAF6EC' },
+          { title: 'Strength of Materials', author: 'R. K. Bansal', pages: 1120, color: '#822801', spineText: '#FAF6EC' },
+          { title: 'Highway Engineering', author: 'Khanna & Justo', pages: 740, color: '#376854', spineText: '#FAF6EC' },
+          { title: 'Building Materials', author: 'S. K. Duggal', pages: 616, color: '#512422', spineText: '#FAF6EC' },
+          { title: 'Steel Structures Design', author: 'S. K. Duggal', pages: 940, color: '#2F4858', spineText: '#FAF6EC' },
+          { title: 'Irrigation & Water Power', author: 'B. C. Punmia', pages: 980, color: '#1F513F', spineText: '#E6C98A' },
+          { title: 'Environmental Engineering', author: 'S. K. Garg', pages: 860, color: '#013A29', spineText: '#FAF6EC' },
+          { title: 'Geotechnical Engineering', author: 'Braja M. Das', pages: 912, color: '#A23E18', spineText: '#FAF6EC' },
+          { title: 'Engineering Hydrology', author: 'K. Subramanya', pages: 544, color: '#6C3A37', spineText: '#FAF6EC' },
+          { title: 'Concrete Technology', author: 'M. S. Shetty', pages: 650, color: '#B58938', spineText: '#191C1A' },
+          { title: 'Prestressed Concrete', author: 'N. Krishna Raju', pages: 760, color: '#191C1A', spineText: '#E6C98A' },
+          { title: 'Bridge Engineering', author: 'S. Ponnuswamy', pages: 590, color: '#3B2416', spineText: '#FAF6EC' },
+          { title: 'Construction Planning', author: 'Peurifoy & Schexnayder', pages: 832, color: '#5A3825', spineText: '#FAF6EC' }
+        ]
+      },
+      {
+        id: 'fiction', code: 'J', name: 'Fiction', wing: 'South Reading Room',
+        tagline: 'Worlds, voyages, and enduring stories',
+        books: [
+          { title: 'Dune', author: 'Frank Herbert', pages: 688, color: '#A23E18', spineText: '#FAF6EC' },
+          { title: '1984', author: 'George Orwell', pages: 328, color: '#191C1A', spineText: '#FAF6EC' },
+          { title: 'The Hobbit', author: 'J. R. R. Tolkien', pages: 368, color: '#013A29', spineText: '#E6C98A' },
+          { title: "Harry Potter & Philosopher's Stone", author: 'J. K. Rowling', pages: 332, color: '#512422', spineText: '#E6C98A' },
+          { title: 'The Alchemist', author: 'Paulo Coelho', pages: 208, color: '#B58938', spineText: '#191C1A' },
+          { title: 'Pride and Prejudice', author: 'Jane Austen', pages: 432, color: '#6C3A37', spineText: '#FAF6EC' },
+          { title: "Hitchhiker's Guide to the Galaxy", author: 'Douglas Adams', pages: 224, color: '#2F4858', spineText: '#FAF6EC' },
+          { title: 'To Kill a Mockingbird', author: 'Harper Lee', pages: 336, color: '#5A3825', spineText: '#FAF6EC' },
+          { title: 'The God of Small Things', author: 'Arundhati Roy', pages: 352, color: '#1F513F', spineText: '#FAF6EC' },
+          { title: 'Project Hail Mary', author: 'Andy Weir', pages: 496, color: '#3B2416', spineText: '#E6C98A' },
+          { title: 'Malgudi Days', author: 'R. K. Narayan', pages: 264, color: '#822801', spineText: '#FAF6EC' },
+          { title: 'The Hunger Games', author: 'Suzanne Collins', pages: 384, color: '#2E312E', spineText: '#E6C98A' },
+          { title: 'The Great Gatsby', author: 'F. Scott Fitzgerald', pages: 180, color: '#013A29', spineText: '#FAF6EC' },
+          { title: 'Brave New World', author: 'Aldous Huxley', pages: 288, color: '#2F4858', spineText: '#FAF6EC' },
+          { title: 'Crime and Punishment', author: 'Fyodor Dostoevsky', pages: 671, color: '#512422', spineText: '#FAF6EC' },
+          { title: 'One Hundred Years of Solitude', author: 'Gabriel García Márquez', pages: 417, color: '#376854', spineText: '#FAF6EC' }
+        ]
+      },
+      {
+        id: 'history', code: 'K', name: 'History & Lives', wing: 'South Reading Room',
+        tagline: 'Civilizations, memoirs, and turning points',
+        books: [
+          { title: 'Sapiens', author: 'Yuval Noah Harari', pages: 464, color: '#5A3825', spineText: '#FAF6EC' },
+          { title: 'Wings of Fire', author: 'A. P. J. Abdul Kalam', pages: 212, color: '#A23E18', spineText: '#FAF6EC' },
+          { title: 'The Diary of a Young Girl', author: 'Anne Frank', pages: 304, color: '#6C3A37', spineText: '#FAF6EC' },
+          { title: 'Steve Jobs', author: 'Walter Isaacson', pages: 656, color: '#191C1A', spineText: '#FAF6EC' },
+          { title: 'The Discovery of India', author: 'Jawaharlal Nehru', pages: 648, color: '#013A29', spineText: '#E6C98A' },
+          { title: 'Guns, Germs, and Steel', author: 'Jared Diamond', pages: 528, color: '#3B2416', spineText: '#FAF6EC' },
+          { title: 'Long Walk to Freedom', author: 'Nelson Mandela', pages: 656, color: '#1F513F', spineText: '#E6C98A' },
+          { title: 'Educated', author: 'Tara Westover', pages: 352, color: '#512422', spineText: '#FAF6EC' },
+          { title: 'The Silk Roads', author: 'Peter Frankopan', pages: 636, color: '#B58938', spineText: '#191C1A' },
+          { title: 'Team of Rivals', author: 'Doris Kearns Goodwin', pages: 944, color: '#2F4858', spineText: '#FAF6EC' },
+          { title: 'The Wright Brothers', author: 'David McCullough', pages: 336, color: '#822801', spineText: '#FAF6EC' },
+          { title: 'India After Gandhi', author: 'Ramachandra Guha', pages: 960, color: '#013A29', spineText: '#FAF6EC' },
+          { title: 'Leonardo da Vinci', author: 'Walter Isaacson', pages: 624, color: '#5A3825', spineText: '#E6C98A' },
+          { title: 'SPQR: Ancient Rome', author: 'Mary Beard', pages: 608, color: '#512422', spineText: '#FAF6EC' },
+          { title: 'The Rise & Fall of 3rd Reich', author: 'William L. Shirer', pages: 1249, color: '#191C1A', spineText: '#E6C98A' },
+          { title: 'Alexander Hamilton', author: 'Ron Chernow', pages: 818, color: '#376854', spineText: '#FAF6EC' }
+        ]
+      },
+      {
+        id: 'growth', code: 'L', name: 'Self-Growth', wing: 'Garden Alcove',
+        tagline: 'Habits, focus, and clear thinking',
+        books: [
+          { title: 'Atomic Habits', author: 'James Clear', pages: 320, color: '#013A29', spineText: '#E6C98A' },
+          { title: 'Deep Work', author: 'Cal Newport', pages: 304, color: '#2F4858', spineText: '#FAF6EC' },
+          { title: 'Thinking, Fast and Slow', author: 'Daniel Kahneman', pages: 512, color: '#A23E18', spineText: '#FAF6EC' },
+          { title: 'Ikigai', author: 'García & Miralles', pages: 208, color: '#376854', spineText: '#FAF6EC' },
+          { title: 'The Psychology of Money', author: 'Morgan Housel', pages: 256, color: '#B58938', spineText: '#191C1A' },
+          { title: 'Zero to One', author: 'Peter Thiel', pages: 224, color: '#191C1A', spineText: '#FAF6EC' },
+          { title: "Man's Search for Meaning", author: 'Viktor E. Frankl', pages: 184, color: '#512422', spineText: '#FAF6EC' },
+          { title: 'Show Your Work!', author: 'Austin Kleon', pages: 224, color: '#5A3825', spineText: '#FAF6EC' },
+          { title: '7 Habits of Effective People', author: 'Stephen R. Covey', pages: 432, color: '#3B2416', spineText: '#E6C98A' },
+          { title: 'Mindset', author: 'Carol S. Dweck', pages: 320, color: '#1F513F', spineText: '#FAF6EC' },
+          { title: 'Grit', author: 'Angela Duckworth', pages: 352, color: '#6C3A37', spineText: '#FAF6EC' },
+          { title: 'Essentialism', author: 'Greg McKeown', pages: 272, color: '#2F4858', spineText: '#FAF6EC' },
+          { title: 'Make It Stick', author: 'Brown, Roediger & McDaniel', pages: 336, color: '#822801', spineText: '#FAF6EC' },
+          { title: 'Flow', author: 'Mihaly Csikszentmihalyi', pages: 336, color: '#013A29', spineText: '#FAF6EC' },
+          { title: 'Four Thousand Weeks', author: 'Oliver Burkeman', pages: 288, color: '#512422', spineText: '#E6C98A' },
+          { title: 'Range', author: 'David Epstein', pages: 352, color: '#5A3825', spineText: '#FAF6EC' }
+        ]
+      },
+      {
+        id: 'philosophy', code: 'M', name: 'Philosophy & Ethics', wing: 'Garden Alcove',
+        tagline: 'Stoic journals, dialogues, and first principles',
+        books: [
+          { title: 'Meditations', author: 'Marcus Aurelius', pages: 256, color: '#3B2416', spineText: '#E6C98A' },
+          { title: 'The Republic', author: 'Plato', pages: 416, color: '#512422', spineText: '#FAF6EC' },
+          { title: 'Nicomachean Ethics', author: 'Aristotle', pages: 368, color: '#013A29', spineText: '#FAF6EC' },
+          { title: 'Beyond Good and Evil', author: 'Friedrich Nietzsche', pages: 288, color: '#191C1A', spineText: '#E6C98A' },
+          { title: 'Critique of Pure Reason', author: 'Immanuel Kant', pages: 784, color: '#2F4858', spineText: '#FAF6EC' },
+          { title: 'The Art of War', author: 'Sun Tzu', pages: 160, color: '#822801', spineText: '#FAF6EC' },
+          { title: 'Tao Te Ching', author: 'Laozi', pages: 144, color: '#1F513F', spineText: '#FAF6EC' },
+          { title: 'Justice', author: 'Michael J. Sandel', pages: 320, color: '#5A3825', spineText: '#FAF6EC' },
+          { title: 'Letters from a Stoic', author: 'Seneca', pages: 256, color: '#6C3A37', spineText: '#FAF6EC' },
+          { title: 'Discourses & Selected Writings', author: 'Epictetus', pages: 288, color: '#376854', spineText: '#FAF6EC' },
+          { title: 'Being and Time', author: 'Martin Heidegger', pages: 589, color: '#191C1A', spineText: '#FAF6EC' },
+          { title: 'Tractatus Logico-Philosophicus', author: 'Ludwig Wittgenstein', pages: 128, color: '#B58938', spineText: '#191C1A' },
+          { title: 'A Theory of Justice', author: 'John Rawls', pages: 560, color: '#2F4858', spineText: '#E6C98A' },
+          { title: 'The Myth of Sisyphus', author: 'Albert Camus', pages: 224, color: '#A23E18', spineText: '#FAF6EC' },
+          { title: 'Sophie’s World', author: 'Jostein Gaarder', pages: 544, color: '#013A29', spineText: '#FAF6EC' },
+          { title: 'Bhagavad Gita', author: 'Eknath Easwaran (Tr.)', pages: 296, color: '#512422', spineText: '#E6C98A' }
+        ]
+      },
+      {
+        id: 'medicine', code: 'N', name: 'Medicine & Anatomy', wing: 'North Conservatory',
+        tagline: 'Clinical physiology, pathology, and healing',
+        books: [
+          { title: "Gray's Anatomy", author: 'Henry Gray', pages: 1584, color: '#512422', spineText: '#E6C98A' },
+          { title: "Harrison's Internal Medicine", author: 'Dennis Kasper', pages: 1420, color: '#013A29', spineText: '#FAF6EC' },
+          { title: 'Guyton & Hall Physiology', author: 'John E. Hall', pages: 1152, color: '#2F4858', spineText: '#FAF6EC' },
+          { title: 'Robbins Pathologic Basis', author: 'Vinay Kumar', pages: 1392, color: '#6C3A37', spineText: '#FAF6EC' },
+          { title: 'The Body', author: 'Bill Bryson', pages: 464, color: '#A23E18', spineText: '#FAF6EC' },
+          { title: 'When Breath Becomes Air', author: 'Paul Kalanithi', pages: 256, color: '#191C1A', spineText: '#FAF6EC' },
+          { title: 'Being Mortal', author: 'Atul Gawande', pages: 304, color: '#376854', spineText: '#FAF6EC' },
+          { title: 'Basic & Clinical Pharmacology', author: 'Bertram Katzung', pages: 1248, color: '#3B2416', spineText: '#E6C98A' },
+          { title: 'Atlas of Human Anatomy', author: 'Frank H. Netter', pages: 640, color: '#822801', spineText: '#FAF6EC' },
+          { title: 'Lehninger Biochemistry', author: 'Nelson & Cox', pages: 1328, color: '#1F513F', spineText: '#FAF6EC' },
+          { title: 'Jawetz Medical Microbiology', author: 'Stefan Riedel', pages: 864, color: '#5A3825', spineText: '#FAF6EC' },
+          { title: 'Langman Embryology', author: 'T. W. Sadler', pages: 432, color: '#B58938', spineText: '#191C1A' },
+          { title: 'Complications', author: 'Atul Gawande', pages: 288, color: '#2F4858', spineText: '#FAF6EC' },
+          { title: 'Do No Harm', author: 'Henry Marsh', pages: 292, color: '#512422', spineText: '#FAF6EC' },
+          { title: 'Principles of Neural Science', author: 'Eric Kandel', pages: 1709, color: '#013A29', spineText: '#E6C98A' },
+          { title: 'Bates Physical Examination', author: 'Lynn S. Bickley', pages: 1056, color: '#191C1A', spineText: '#FAF6EC' }
+        ]
+      },
+      {
+        id: 'arts', code: 'P', name: 'Arts & Architecture', wing: 'West Atrium',
+        tagline: 'Form, color theory, and spatial craft',
+        books: [
+          { title: 'The Story of Art', author: 'E. H. Gombrich', pages: 688, color: '#A23E18', spineText: '#FAF6EC' },
+          { title: 'Ways of Seeing', author: 'John Berger', pages: 176, color: '#191C1A', spineText: '#E6C98A' },
+          { title: 'Form, Space & Order', author: 'Francis D. K. Ching', pages: 448, color: '#5A3825', spineText: '#FAF6EC' },
+          { title: 'Timeless Way of Building', author: 'Christopher Alexander', pages: 560, color: '#013A29', spineText: '#FAF6EC' },
+          { title: 'Interaction of Color', author: 'Josef Albers', pages: 208, color: '#B58938', spineText: '#191C1A' },
+          { title: 'Steal Like an Artist', author: 'Austin Kleon', pages: 160, color: '#2E312E', spineText: '#FAF6EC' },
+          { title: 'Grid Systems', author: 'Josef Müller-Brockmann', pages: 176, color: '#512422', spineText: '#FAF6EC' },
+          { title: 'A Pattern Language', author: 'Christopher Alexander', pages: 1171, color: '#1F513F', spineText: '#E6C98A' },
+          { title: 'Design of Everyday Things', author: 'Don Norman', pages: 368, color: '#2F4858', spineText: '#FAF6EC' },
+          { title: 'Elements of Typographic Style', author: 'Robert Bringhurst', pages: 398, color: '#3B2416', spineText: '#E6C98A' },
+          { title: 'Towards a New Architecture', author: 'Le Corbusier', pages: 320, color: '#6C3A37', spineText: '#FAF6EC' },
+          { title: 'Understanding Comics', author: 'Scott McCloud', pages: 215, color: '#822801', spineText: '#FAF6EC' },
+          { title: 'Color and Light', author: 'James Gurney', pages: 224, color: '#376854', spineText: '#FAF6EC' },
+          { title: 'Thinking with Type', author: 'Ellen Lupton', pages: 224, color: '#191C1A', spineText: '#FAF6EC' },
+          { title: 'History of Architecture', author: 'Banister Fletcher', pages: 1794, color: '#512422', spineText: '#E6C98A' },
+          { title: '101 Things I Learned in Arch.', author: 'Matthew Frederick', pages: 208, color: '#013A29', spineText: '#FAF6EC' }
+        ]
+      },
+      {
+        id: 'astronomy', code: 'Q', name: 'Astronomy & Space', wing: 'North Conservatory',
+        tagline: 'Orbits, nebulae, and cosmic voyages',
+        books: [
+          { title: 'Pale Blue Dot', author: 'Carl Sagan', pages: 429, color: '#2F4858', spineText: '#E6C98A' },
+          { title: 'The Martian', author: 'Andy Weir', pages: 384, color: '#A23E18', spineText: '#FAF6EC' },
+          { title: 'Principia Mathematica', author: 'Isaac Newton', pages: 974, color: '#3B2416', spineText: '#E6C98A' },
+          { title: 'Black Holes & Time Warps', author: 'Kip S. Thorne', pages: 619, color: '#191C1A', spineText: '#FAF6EC' },
+          { title: 'Cosmos: Possible Worlds', author: 'Ann Druyan', pages: 384, color: '#013A29', spineText: '#FAF6EC' },
+          { title: "An Astronaut's Guide", author: 'Chris Hadfield', pages: 304, color: '#5A3825', spineText: '#FAF6EC' },
+          { title: 'Endurance', author: 'Scott Kelly', pages: 400, color: '#512422', spineText: '#FAF6EC' },
+          { title: 'Packing for Mars', author: 'Mary Roach', pages: 334, color: '#B58938', spineText: '#191C1A' },
+          { title: 'Modern Astrophysics', author: 'Carroll & Ostlie', pages: 1400, color: '#1F513F', spineText: '#E6C98A' },
+          { title: 'The Right Stuff', author: 'Tom Wolfe', pages: 448, color: '#822801', spineText: '#FAF6EC' },
+          { title: 'A Man on the Moon', author: 'Andrew Chaikin', pages: 670, color: '#2F4858', spineText: '#FAF6EC' },
+          { title: 'Death by Black Hole', author: 'Neil deGrasse Tyson', pages: 384, color: '#6C3A37', spineText: '#FAF6EC' },
+          { title: 'Welcome to the Universe', author: 'Tyson, Strauss & Gott', pages: 472, color: '#013A29', spineText: '#FAF6EC' },
+          { title: 'The Fabric of the Cosmos', author: 'Brian Greene', pages: 569, color: '#376854', spineText: '#FAF6EC' },
+          { title: 'Liftoff', author: 'Eric Berger', pages: 288, color: '#191C1A', spineText: '#E6C98A' },
+          { title: 'Ignition!', author: 'John D. Clark', pages: 214, color: '#5A3825', spineText: '#FAF6EC' }
+        ]
+      },
+      {
+        id: 'economics', code: 'R', name: 'Economics & Finance', wing: 'South Reading Room',
+        tagline: 'Markets, incentives, and global wealth',
+        books: [
+          { title: 'The Wealth of Nations', author: 'Adam Smith', pages: 1152, color: '#013A29', spineText: '#E6C98A' },
+          { title: 'Capital in the 21st Century', author: 'Thomas Piketty', pages: 696, color: '#512422', spineText: '#FAF6EC' },
+          { title: 'Freakonomics', author: 'Levitt & Dubner', pages: 336, color: '#B58938', spineText: '#191C1A' },
+          { title: 'The Intelligent Investor', author: 'Benjamin Graham', pages: 640, color: '#191C1A', spineText: '#E6C98A' },
+          { title: 'Principles', author: 'Ray Dalio', pages: 592, color: '#2F4858', spineText: '#FAF6EC' },
+          { title: 'Thinking Strategically', author: 'Dixit & Nalebuff', pages: 416, color: '#5A3825', spineText: '#FAF6EC' },
+          { title: 'Poor Economics', author: 'Banerjee & Duflo', pages: 320, color: '#1F513F', spineText: '#FAF6EC' },
+          { title: 'Nudge', author: 'Thaler & Sunstein', pages: 312, color: '#822801', spineText: '#FAF6EC' },
+          { title: 'Microeconomics', author: 'Hal R. Varian', pages: 832, color: '#3B2416', spineText: '#E6C98A' },
+          { title: 'Macroeconomics', author: 'N. Gregory Mankiw', pages: 672, color: '#6C3A37', spineText: '#FAF6EC' },
+          { title: 'Why Nations Fail', author: 'Acemoglu & Robinson', pages: 544, color: '#A23E18', spineText: '#FAF6EC' },
+          { title: 'Lords of Finance', author: 'Liaquat Ahamed', pages: 576, color: '#2F4858', spineText: '#FAF6EC' },
+          { title: 'The Big Short', author: 'Michael Lewis', pages: 291, color: '#013A29', spineText: '#FAF6EC' },
+          { title: 'Misbehaving', author: 'Richard H. Thaler', pages: 432, color: '#376854', spineText: '#FAF6EC' },
+          { title: 'Basic Economics', author: 'Thomas Sowell', pages: 704, color: '#512422', spineText: '#FAF6EC' },
+          { title: 'Random Walk Down Wall St.', author: 'Burton G. Malkiel', pages: 464, color: '#191C1A', spineText: '#FAF6EC' }
+        ]
+      },
+      {
+        id: 'poetry', code: 'S', name: 'Poetry & Classics', wing: 'Garden Alcove',
+        tagline: 'Verse, epics, and timeless cadence',
+        books: [
+          { title: 'Leaves of Grass', author: 'Walt Whitman', pages: 462, color: '#1F513F', spineText: '#E6C98A' },
+          { title: 'The Odyssey', author: 'Homer', pages: 541, color: '#3B2416', spineText: '#FAF6EC' },
+          { title: 'Gitanjali', author: 'Rabindranath Tagore', pages: 128, color: '#B58938', spineText: '#191C1A' },
+          { title: 'Collected Poems of Rumi', author: 'Jalal al-Din Rumi', pages: 384, color: '#6C3A37', spineText: '#FAF6EC' },
+          { title: 'The Waste Land', author: 'T. S. Eliot', pages: 144, color: '#191C1A', spineText: '#FAF6EC' },
+          { title: 'Paradise Lost', author: 'John Milton', pages: 480, color: '#512422', spineText: '#E6C98A' },
+          { title: 'The Iliad', author: 'Homer', pages: 683, color: '#822801', spineText: '#FAF6EC' },
+          { title: 'Divine Comedy', author: 'Dante Alighieri', pages: 798, color: '#5A3825', spineText: '#E6C98A' },
+          { title: 'Complete Poems of Dickinson', author: 'Emily Dickinson', pages: 770, color: '#013A29', spineText: '#FAF6EC' },
+          { title: 'Milk and Honey', author: 'Rupi Kaur', pages: 208, color: '#2F4858', spineText: '#FAF6EC' },
+          { title: 'The Prophet', author: 'Kahlil Gibran', pages: 128, color: '#A23E18', spineText: '#FAF6EC' },
+          { title: 'Ariel', author: 'Sylvia Plath', pages: 112, color: '#376854', spineText: '#FAF6EC' },
+          { title: 'Shakespeare’s Sonnets', author: 'William Shakespeare', pages: 320, color: '#512422', spineText: '#FAF6EC' },
+          { title: 'The Aeneid', author: 'Virgil', pages: 496, color: '#3B2416', spineText: '#FAF6EC' },
+          { title: 'Devotions', author: 'Mary Oliver', pages: 480, color: '#1F513F', spineText: '#FAF6EC' },
+          { title: 'Songs of Kabir', author: 'Kabir', pages: 160, color: '#B58938', spineText: '#191C1A' }
+        ]
+      },
+      {
+        id: 'geography', code: 'T', name: 'Geography & Atlases', wing: 'North Conservatory',
+        tagline: 'Cartography, landforms, climate, and geopolitics',
+        books: [
+          { title: 'Prisoners of Geography', author: 'Tim Marshall', pages: 320, color: '#013A29', spineText: '#E6C98A' },
+          { title: 'Certificate Physical Geography', author: 'Goh Cheng Leong', pages: 384, color: '#5A3825', spineText: '#FAF6EC' },
+          { title: 'The Revenge of Geography', author: 'Robert D. Kaplan', pages: 432, color: '#2F4858', spineText: '#FAF6EC' },
+          { title: 'Oxford School Atlas', author: 'Oxford Cartographers', pages: 208, color: '#A23E18', spineText: '#FAF6EC' },
+          { title: 'Physical Geography', author: 'Savindra Singh', pages: 768, color: '#1F513F', spineText: '#E6C98A' },
+          { title: 'Indian & World Geography', author: 'Majid Husain', pages: 896, color: '#512422', spineText: '#FAF6EC' },
+          { title: 'Geopolitics & Borders', author: 'Klaus Dodds', pages: 240, color: '#3B2416', spineText: '#FAF6EC' },
+          { title: 'Cartographia: Mapping the World', author: 'Vincent Virga', pages: 272, color: '#B58938', spineText: '#191C1A' },
+          { title: 'Human Geography', author: 'Majid Husain', pages: 610, color: '#6C3A37', spineText: '#FAF6EC' },
+          { title: 'Power of Geography', author: 'Tim Marshall', pages: 352, color: '#191C1A', spineText: '#E6C98A' },
+          { title: 'Geomorphology', author: 'Savindra Singh', pages: 650, color: '#822801', spineText: '#FAF6EC' },
+          { title: 'Climatology & Oceanography', author: 'D. S. Lal', pages: 540, color: '#2F4858', spineText: '#FAF6EC' },
+          { title: 'On the Map', author: 'Simon Garfield', pages: 464, color: '#376854', spineText: '#FAF6EC' },
+          { title: 'Times Comprehensive Atlas', author: 'Times Cartography', pages: 544, color: '#013A29', spineText: '#FAF6EC' },
+          { title: 'Principles of Cartography', author: 'Erwin Raisz', pages: 315, color: '#5A3825', spineText: '#E6C98A' },
+          { title: 'Atlas Obscura', author: 'Joshua Foer', pages: 480, color: '#512422', spineText: '#FAF6EC' }
+        ]
+      },
+      {
+        id: 'rnd', code: 'U', name: 'Research & Development', wing: 'Engineering Gallery',
+        tagline: 'Innovation pipelines, lab methodology, and applied R&D',
+        books: [
+          { title: 'The Innovator’s Dilemma', author: 'Clayton M. Christensen', pages: 286, color: '#013A29', spineText: '#FAF6EC' },
+          { title: 'The Art of Doing Science & Eng.', author: 'Richard W. Hamming', pages: 432, color: '#512422', spineText: '#FAF6EC' },
+          { title: 'Pasteur’s Quadrant', author: 'Donald E. Stokes', pages: 196, color: '#2F4858', spineText: '#FAF6EC' },
+          { title: 'The Idea Factory', author: 'Jon Gertner', pages: 432, color: '#A23E18', spineText: '#FAF6EC' },
+          { title: 'Skunk Works', author: 'Ben R. Rich', pages: 370, color: '#1F513F', spineText: '#E6C98A' },
+          { title: 'Where Good Ideas Come From', author: 'Steven Johnson', pages: 336, color: '#3B2416', spineText: '#E6C98A' },
+          { title: 'The Design of Everyday Things', author: 'Don Norman', pages: 368, color: '#B58938', spineText: '#191C1A' },
+          { title: 'Loonshots', author: 'Safi Bahcall', pages: 368, color: '#6C3A37', spineText: '#FAF6EC' },
+          { title: 'Working in Public', author: 'Nadia Eghbal', pages: 256, color: '#191C1A', spineText: '#E6C98A' },
+          { title: 'The Dream Machine', author: 'M. Mitchell Waldrop', pages: 502, color: '#822801', spineText: '#FAF6EC' },
+          { title: 'Dealers of Lightning', author: 'Michael A. Hiltzik', pages: 480, color: '#376854', spineText: '#FAF6EC' },
+          { title: 'The Lean Startup', author: 'Eric Ries', pages: 336, color: '#5A3825', spineText: '#FAF6EC' },
+          { title: 'Zero to One', author: 'Peter Thiel', pages: 224, color: '#013A29', spineText: '#E6C98A' },
+          { title: 'Crossing the Chasm', author: 'Geoffrey A. Moore', pages: 288, color: '#2F4858', spineText: '#FAF6EC' },
+          { title: 'Research Design', author: 'John W. Creswell', pages: 304, color: '#512422', spineText: '#FAF6EC' },
+          { title: 'Design of Experiments', author: 'Douglas C. Montgomery', pages: 752, color: '#1F513F', spineText: '#FAF6EC' }
+        ]
+      },
+      {
+        id: 'publications', code: 'V', name: 'Publications & Journals', wing: 'North Conservatory',
+        tagline: 'Academic publishing, peer-reviewed monographs, and editorial craft',
+        books: [
+          { title: 'Chicago Manual of Style', author: 'University of Chicago Press', pages: 1144, color: '#512422', spineText: '#FAF6EC' },
+          { title: 'The Elements of Style', author: 'Strunk & White', pages: 105, color: '#013A29', spineText: '#E6C98A' },
+          { title: 'How to Write a Lot', author: 'Paul J. Silvia', pages: 160, color: '#2F4858', spineText: '#FAF6EC' },
+          { title: 'Writing Science', author: 'Joshua Schimel', pages: 240, color: '#A23E18', spineText: '#FAF6EC' },
+          { title: 'Stylish Academic Writing', author: 'Helen Sword', pages: 220, color: '#3B2416', spineText: '#E6C98A' },
+          { title: 'The Craft of Research', author: 'Wayne C. Booth', pages: 336, color: '#1F513F', spineText: '#FAF6EC' },
+          { title: 'Style: Lessons in Clarity', author: 'Joseph M. Williams', pages: 272, color: '#B58938', spineText: '#191C1A' },
+          { title: 'Air & Light & Time & Space', author: 'Helen Sword', pages: 264, color: '#6C3A37', spineText: '#FAF6EC' },
+          { title: 'Scientific Writing & Comm.', author: 'Angelika H. Hofmann', pages: 760, color: '#191C1A', spineText: '#E6C98A' },
+          { title: 'Publication Manual (APA)', author: 'American Psych. Assoc.', pages: 428, color: '#822801', spineText: '#FAF6EC' },
+          { title: 'MLA Handbook', author: 'Modern Language Assoc.', pages: 384, color: '#376854', spineText: '#FAF6EC' },
+          { title: 'From Dissertation to Book', author: 'William Germano', pages: 152, color: '#5A3825', spineText: '#FAF6EC' },
+          { title: 'Getting It Published', author: 'William Germano', pages: 248, color: '#013A29', spineText: '#FAF6EC' },
+          { title: 'On Writing Well', author: 'William Zinsser', pages: 336, color: '#2F4858', spineText: '#E6C98A' },
+          { title: 'The Visual Display of Info', author: 'Edward R. Tufte', pages: 197, color: '#512422', spineText: '#FAF6EC' },
+          { title: 'Envisioning Information', author: 'Edward R. Tufte', pages: 126, color: '#1F513F', spineText: '#FAF6EC' }
+        ]
+      }
+    ];
+
+    const SLIM_PALETTE = [
+      ['#013A29', '#FAF6EC'], ['#512422', '#FAF6EC'], ['#2F4858', '#FAF6EC'], ['#A23E18', '#FAF6EC'],
+      ['#3B2416', '#E6C98A'], ['#1F513F', '#FAF6EC'], ['#191C1A', '#E6C98A'], ['#5A3825', '#FAF6EC'],
+      ['#822801', '#FAF6EC'], ['#B58938', '#191C1A'], ['#376854', '#FAF6EC'], ['#6C3A37', '#FAF6EC']
+    ];
+    const MORE_BOOKS = {
+      comics: [
+        ['Monster, Vol. 1', 'Naoki Urasawa', 424], ['Berserk, Vol. 1', 'Kentaro Miura', 224], ['Ghost in the Shell', 'Masamune Shirow', 352], ['Yotsuba&!, Vol. 1', 'Kiyohiko Azuma', 208],
+        ['Kingdom Come', 'Mark Waid', 232], ['All-Star Superman', 'Grant Morrison', 304], ['Daredevil: Born Again', 'Frank Miller', 240], ['Scott Pilgrim, Vol. 1', 'Bryan Lee O’Malley', 168],
+        ['Bone: Out from Boneville', 'Jeff Smith', 138], ['Blankets', 'Craig Thompson', 592], ['From Hell', 'Alan Moore', 576], ['Y: The Last Man', 'Brian K. Vaughan', 240],
+        ['Invincible, Vol. 1', 'Robert Kirkman', 128], ['Hellboy: Seed of Destruction', 'Mike Mignola', 128], ['Nausicaä, Vol. 1', 'Hayao Miyazaki', 136], ['Chainsaw Man, Vol. 1', 'Tatsuki Fujimoto', 192],
+        ['Vinland Saga, Vol. 1', 'Makoto Yukimura', 464], ['Vagabond, Vol. 1', 'Takehiko Inoue', 728], ['Tintin: Blue Lotus', 'Hergé', 62], ['Asterix the Gaul', 'René Goscinny', 48]
+      ],
+      science: [
+        ['The Fabric of Reality', 'David Deutsch', 400], ['QED: Strange Theory of Light', 'Richard Feynman', 176], ['The Ancestor’s Tale', 'Richard Dawkins', 688], ['Chaos: Making a New Science', 'James Gleick', 368],
+        ['The Demon-Haunted World', 'Carl Sagan', 457], ['Behave: Biology of Humans', 'Robert Sapolsky', 790], ['The Vital Question', 'Nick Lane', 360], ['Scale', 'Geoffrey West', 496],
+        ['The Order of Time', 'Carlo Rovelli', 240], ['Seven Brief Lessons', 'Carlo Rovelli', 96], ['What Is Life?', 'Erwin Schrödinger', 194], ['The Periodic Table', 'Primo Levi', 233],
+        ['Microbe Hunters', 'Paul de Kruif', 368], ['Wonderful Life', 'Stephen Jay Gould', 352], ['The Tangled Tree', 'David Quammen', 480], ['Immune', 'Philipp Dettmer', 368],
+        ['An Immense World', 'Ed Yong', 464], ['Underland', 'Robert Macfarlane', 496], ['The Sixth Extinction', 'Elizabeth Kolbert', 336], ['Sapiens: Graphic History', 'Yuval Harari', 248]
+      ],
+      maths: [
+        ['Real & Complex Analysis', 'Walter Rudin', 416], ['Linear Algebra', 'Hoffman & Kunze', 416], ['Algebra', 'Michael Artin', 543], ['Measure Theory', 'Terence Tao', 260],
+        ['Visual Complex Analysis', 'Tristan Needham', 592], ['Book of Proof', 'Richard Hammack', 348], ['Counterexamples in Analysis', 'Gelbaum & Olmsted', 194], ['Probability Theory', 'E. T. Jaynes', 758],
+        ['Analytic Number Theory', 'Tom M. Apostol', 352], ['Differential Geometry', 'Manfredo do Carmo', 528], ['Algebraic Topology', 'Allen Hatcher', 556], ['Convex Optimization', 'Boyd & Vandenberghe', 730],
+        ['Numerical Recipes', 'William H. Press', 1256], ['Graph Theory', 'Reinhard Diestel', 428], ['Combinatorics', 'Richard Brualdi', 624], ['Game Theory', 'Drew Fudenberg', 579],
+        ['Stochastic Calculus', 'Steven Shreve', 550], ['Partial Differential Eq.', 'Lawrence C. Evans', 749], ['Mathematical Methods', 'Arfken & Weber', 1220], ['Proofs from THE BOOK', 'Aigner & Ziegler', 326]
+      ],
+      cs: [
+        ['Refactoring', 'Martin Fowler', 448], ['Domain-Driven Design', 'Eric Evans', 560], ['Clean Architecture', 'Robert C. Martin', 432], ['Head First Design Patterns', 'Eric Freeman', 694],
+        ['Structure & Interp. of Comp.', 'Gerald Sussman', 657], ['Modern Operating Systems', 'Andrew Tanenbaum', 1136], ['TCP/IP Illustrated', 'W. Richard Stevens', 1056], ['Unix Network Programming', 'W. Richard Stevens', 1024],
+        ['Effective Java', 'Joshua Bloch', 416], ['Fluent Python', 'Luciano Ramalho', 1012], ['Rust Programming Language', 'Klabnik & Nichols', 560], ['You Don’t Know JS', 'Kyle Simpson', 278],
+        ['Cracking the Coding Interview', 'Gayle Laakmann', 706], ['Algorithm Design Manual', 'Steven Skiena', 793], ['Competitive Programming', 'Steven Halim', 448], ['Pattern Recognition & ML', 'Christopher Bishop', 738],
+        ['Reinforcement Learning', 'Sutton & Barto', 552], ['Speech & Language Processing', 'Jurafsky & Martin', 650], ['Computer Graphics', 'Foley & Van Dam', 1264], ['Distributed Systems', 'Maarten van Steen', 580]
+      ],
+      mechanical: [
+        ['Mechanics of Materials', 'Ferdinand Beer', 864], ['Vector Mechanics: Statics', 'Beer & Johnston', 656], ['Dynamics of Machinery', 'A. R. Holowenko', 512], ['Kinematics of Machinery', 'J. S. Beggs', 448],
+        ['Turbomachinery', 'S. M. Yahya', 680], ['Steam & Gas Turbines', 'R. Yadav', 720], ['Hydraulic Machines', 'Jagdish Lal', 640], ['Strength of Materials', 'S. Timoshenko', 450],
+        ['Theory of Elasticity', 'Timoshenko & Goodier', 567], ['Boundary-Layer Theory', 'Hermann Schlichting', 801], ['Compressible Fluid Flow', 'Ascher Shapiro', 648], ['Engineering Metrology', 'R. K. Jain', 690],
+        ['Operations Research', 'Hamdy A. Taha', 848], ['Industrial Engineering', 'O. P. Khanna', 920], ['Tribology in Machine Design', 'T. A. Stolarski', 320], ['Composite Materials', 'Autar K. Kaw', 490],
+        ['Fracture Mechanics', 'T. L. Anderson', 688], ['Additive Manufacturing', 'Ian Gibson', 512], ['Mechatronics', 'W. Bolton', 656], ['Vehicle Dynamics', 'Thomas Gillespie', 519]
+      ],
+      electrical: [
+        ['Electric Power Distribution', 'A. S. Pabla', 960], ['Electrical Power Systems', 'C. L. Wadhwa', 880], ['Generalized Theory of Machines', 'P. S. Bimbhra', 720], ['Digital Control Systems', 'Benjamin Kuo', 754],
+        ['Linear Control Systems', 'B. S. Manke', 680], ['Circuit Theory', 'A. Chakrabarti', 940], ['Engineering Electromagnetics', 'William H. Hayt', 624], ['Utilization of Electric Power', 'J. B. Gupta', 540],
+        ['Electrical Design & Estimating', 'K. B. Raina', 490], ['Power System Protection', 'Badri Ram', 580], ['HVDC Power Transmission', 'K. R. Padiyar', 610], ['Renewable Energy Systems', 'B. H. Khan', 440],
+        ['Wind & Solar Power', 'Mukund R. Patel', 472], ['Electric Drives', 'Gopal K. Dubey', 420], ['Control of Electrical Drives', 'Werner Leonhard', 460], ['Power Quality', 'C. Sankaran', 224],
+        ['DSP for Power Systems', 'A. G. Phadke', 350], ['Substation Engineering', 'John D. McDonald', 520], ['Illumination Engineering', 'C. L. Wadhwa', 320], ['Microgrids: Architectures', 'Nikos Hatziargyriou', 340]
+      ],
+      electronics: [
+        ['Integrated Electronics', 'Millman & Halkias', 912], ['Pulse & Digital Circuits', 'Millman & Taub', 878], ['Solid State Electronic Devices', 'Ben Streetman', 608], ['Microprocessor 8085', 'Ramesh Gaonkar', 832],
+        ['Microprocessors & Interfacing', 'Douglas V. Hall', 624], ['ARM System Developer’s Guide', 'Andrew Sloss', 704], ['Digital Integrated Circuits', 'Jan M. Rabaey', 760], ['Verilog HDL', 'Samir Palnitkar', 496],
+        ['VHDL Programming', 'Douglas L. Perry', 528], ['Optical Fiber Communications', 'Gerd Keiser', 672], ['Wireless Communications', 'Theodore Rappaport', 736], ['Information Theory', 'Cover & Thomas', 776],
+        ['Error Control Coding', 'Lin & Costello', 1272], ['Radar Principles', 'Merrill Skolnik', 784], ['Satellite Communications', 'Timothy Pratt', 560], ['Biomedical Instrumentation', 'R. S. Khandpur', 960],
+        ['Power Semiconductor Devices', 'B. Jayant Baliga', 1072], ['MEMS & Microsystems', 'Tai-Ran Hsu', 480], ['Nanoelectronics', 'George W. Hanson', 352], ['FPGA Prototyping', 'Pong P. Chu', 520]
+      ],
+      civil: [
+        ['Theory of Structures', 'S. Ramamrutham', 1140], ['Design of Concrete Structures', 'Arthur Nilson', 816], ['Limit State Design of Steel', 'S. K. Duggal', 740], ['Foundation Analysis', 'Joseph E. Bowles', 1241],
+        ['Traffic & Highway Eng', 'Nicholas Garber', 1248], ['Airport Planning & Design', 'S. K. Khanna', 520], ['Railway Engineering', 'S. C. Saxena', 710], ['Water Supply Engineering', 'B. C. Punmia', 590],
+        ['Wastewater Engineering', 'Metcalf & Eddy', 1848], ['Fluid Mechanics & Hydraulics', 'R. K. Bansal', 1100], ['Open Channel Hydraulics', 'Ven Te Chow', 728], ['Estimating & Costing', 'B. N. Dutta', 680],
+        ['Engineering Geology', 'Parbin Singh', 610], ['Remote Sensing & GIS', 'Basudeb Bhatta', 744], ['Earthquake Resistant Design', 'Pankaj Agarwal', 624], ['Timber & Masonry Structures', 'Donald Breyer', 960],
+        ['Coastal Engineering', 'Robert Sorensen', 340], ['Tunnel Engineering', 'S. P. Singh', 420], ['Dam Engineering', 'S. K. Sharma', 540], ['Smart Cities Infrastructure', 'Anthopoulos', 380]
+      ],
+      fiction: [
+        ['The Catcher in the Rye', 'J. D. Salinger', 277], ['Fahrenheit 451', 'Ray Bradbury', 249], ['Jane Eyre', 'Charlotte Brontë', 532], ['Wuthering Heights', 'Emily Brontë', 416],
+        ['Frankenstein', 'Mary Shelley', 280], ['Dracula', 'Bram Stoker', 418], ['The Count of Monte Cristo', 'Alexandre Dumas', 1276], ['Les Misérables', 'Victor Hugo', 1463],
+        ['Anna Karenina', 'Leo Tolstoy', 864], ['War and Peace', 'Leo Tolstoy', 1225], ['The Kite Runner', 'Khaled Hosseini', 371], ['A Thousand Splendid Suns', 'Khaled Hosseini', 384],
+        ['Life of Pi', 'Yann Martel', 326], ['The Book Thief', 'Markus Zusak', 552], ['The Shadow of the Wind', 'Carlos Ruiz Zafón', 487], ['Norwegian Wood', 'Haruki Murakami', 296],
+        ['Kafka on the Shore', 'Haruki Murakami', 467], ['The Name of the Wind', 'Patrick Rothfuss', 662], ['Neuromancer', 'William Gibson', 271], ['Foundation', 'Isaac Asimov', 255]
+      ],
+      history: [
+        ['The Guns of August', 'Barbara Tuchman', 511], ['1776', 'David McCullough', 386], ['The Warmth of Other Suns', 'Isabel Wilkerson', 622], ['Unbroken', 'Laura Hillenbrand', 473],
+        ['Alexander the Great', 'Robin Lane Fox', 576], ['Cleopatra: A Life', 'Stacy Schiff', 368], ['Genghis Khan', 'Jack Weatherford', 312], ['The Anarchy', 'William Dalrymple', 576],
+        ['Early India', 'Romila Thapar', 592], ['The Argumentative Indian', 'Amartya Sen', 432], ['Autobiography of a Yogi', 'Paramahansa Yogananda', 520], ['Benjamin Franklin', 'Walter Isaacson', 590],
+        ['Einstein: His Life & Universe', 'Walter Isaacson', 675], ['Grant', 'Ron Chernow', 1104], ['A People’s History', 'Howard Zinn', 729], ['Postwar: Europe Since 1945', 'Tony Judt', 960],
+        ['The Cold War', 'John Lewis Gaddis', 352], ['1491: Americas Before Columbus', 'Charles C. Mann', 541], ['Salt: A World History', 'Mark Kurlansky', 484], ['Cod: Biography of a Fish', 'Mark Kurlansky', 294]
+      ],
+      growth: [
+        ['The 4-Hour Workweek', 'Tim Ferriss', 416], ['Can’t Hurt Me', 'David Goggins', 364], ['Extreme Ownership', 'Jocko Willink', 384], ['The Power of Habit', 'Charles Duhigg', 371],
+        ['Drive', 'Daniel H. Pink', 272], ['Outliers', 'Malcolm Gladwell', 309], ['Blink', 'Malcolm Gladwell', 296], ['Start with Why', 'Simon Sinek', 256],
+        ['Leaders Eat Last', 'Simon Sinek', 368], ['How to Win Friends', 'Dale Carnegie', 291], ['Meditations for Mortals', 'Oliver Burkeman', 240], ['Digital Minimalism', 'Cal Newport', 304],
+        ['So Good They Can’t Ignore You', 'Cal Newport', 288], ['The Obstacle Is the Way', 'Ryan Holiday', 224], ['Ego Is the Enemy', 'Ryan Holiday', 256], ['Stillness Is the Key', 'Ryan Holiday', 288],
+        ['Quiet', 'Susan Cain', 352], ['Daring Greatly', 'Brené Brown', 320], ['The Creative Act', 'Rick Rubin', 432], ['Peak', 'Anders Ericsson', 336]
+      ],
+      philosophy: [
+        ['Critique of Practical Reason', 'Immanuel Kant', 240], ['Phenomenology of Spirit', 'G. W. F. Hegel', 595], ['Being and Nothingness', 'Jean-Paul Sartre', 864], ['Ethics', 'Baruch Spinoza', 288],
+        ['Leviathan', 'Thomas Hobbes', 736], ['Two Treatises of Government', 'John Locke', 464], ['The Social Contract', 'Jean-Jacques Rousseau', 192], ['On Liberty', 'John Stuart Mill', 176],
+        ['Utilitarianism', 'John Stuart Mill', 128], ['Fear and Trembling', 'Søren Kierkegaard', 192], ['Thus Spoke Zarathustra', 'Friedrich Nietzsche', 352], ['The Prince', 'Niccolò Machiavelli', 144],
+        ['Analects', 'Confucius', 240], ['Zhuangzi: Basic Writings', 'Zhuangzi', 160], ['Upanishads', 'Eknath Easwaran (Tr.)', 384], ['Dhammapada', 'Thomas Byrom (Tr.)', 192],
+        ['The Second Sex', 'Simone de Beauvoir', 800], ['Discipline and Punish', 'Michel Foucault', 333], ['Simulacra and Simulation', 'Jean Baudrillard', 164], ['Consolations of Philosophy', 'Alain de Botton', 265]
+      ],
+      medicine: [
+        ['Harper’s Illustrated Biochem.', 'Victor Rodwell', 800], ['Ganong’s Medical Physiology', 'Kim E. Barrett', 768], ['Snell’s Clinical Anatomy', 'Richard S. Snell', 768], ['Moore’s Clinically Oriented Anat.', 'Keith L. Moore', 1168],
+        ['Park’s Preventive Medicine', 'K. Park', 960], ['Nelson Textbook of Pediatrics', 'Robert Kliegman', 4264], ['Sabiston Textbook of Surgery', 'Courtney Townsend', 2176], ['Williams Obstetrics', 'F. Gary Cunningham', 1376],
+        ['Goodman & Gilman Pharmacology', 'Laurence Brunton', 1440], ['Davidson’s Principles of Med.', 'Ian Penman', 1440], ['Kumar & Clark’s Clinical Med.', 'Adam Feather', 1480], ['First Aid for the USMLE', 'Tao Le', 848],
+        ['The House of God', 'Samuel Shem', 384], ['Gifted Hands', 'Ben Carson', 240], ['Checklist Manifesto', 'Atul Gawande', 209], ['Better: Surgeon’s Notes', 'Atul Gawande', 288],
+        ['The Man Who Mistook His Wife', 'Oliver Sacks', 256], ['Awakenings', 'Oliver Sacks', 464], ['Breath: New Science', 'James Nestor', 304], ['Why We Sleep', 'Matthew Walker', 368]
+      ],
+      arts: [
+        ['On Photography', 'Susan Sontag', 207], ['The Poetics of Space', 'Gaston Bachelard', 296], ['Complexity & Contradiction', 'Robert Venturi', 136], ['Delirious New York', 'Rem Koolhaas', 318],
+        ['Atmospheres', 'Peter Zumthor', 76], ['The Eyes of the Skin', 'Juhani Pallasmaa', 128], ['Experiencing Architecture', 'Steen Eiler Rasmussen', 248], ['100 Ideas That Changed Graphic Design', 'Steven Heller', 216],
+        ['Meggs’ History of Graphic Design', 'Philip B. Meggs', 624], ['Layout Essentials', 'Beth Tondreau', 208], ['Universal Principles of Design', 'William Lidwell', 272], ['The Art Spirit', 'Robert Henri', 288],
+        ['Letters to a Young Poet', 'Rainer Maria Rilke', 112], ['Ways of Curating', 'Hans Ulrich Obrist', 192], ['Sculpting in Time', 'Andrei Tarkovsky', 256], ['Hitchcock / Truffaut', 'François Truffaut', 368],
+        ['Making Movies', 'Sidney Lumet', 240], ['Save the Cat!', 'Blake Snyder', 216], ['Story: Substance, Structure', 'Robert McKee', 466], ['Framed Ink', 'Marcos Mateu-Mestre', 128]
+      ],
+      astronomy: [
+        ['The Cosmic Perspective', 'Jeffrey Bennett', 848], ['Universe', 'Roger Freedman', 768], ['Foundations of Astrophysics', 'Barbara Ryden', 620], ['Extragalactic Astronomy', 'Peter Schneider', 626],
+        ['Gravitation', 'Misner, Thorne & Wheeler', 1279], ['Spacetime and Geometry', 'Sean Carroll', 513], ['The First Three Minutes', 'Steven Weinberg', 203], ['Before the Big Bang', 'Brian Clegg', 320],
+        ['Hyperspace', 'Michio Kaku', 384], ['Parallel Worlds', 'Michio Kaku', 448], ['Astrophysics of Planet Formation', 'Philip Armitage', 294], ['Exoplanet Atmospheres', 'Sara Seager', 248],
+        ['Chasing New Horizons', 'Alan Stern', 320], ['Failure Is Not an Option', 'Gene Kranz', 415], ['Carrying the Fire', 'Michael Collins', 512], ['Moonwalker', 'Charlie Duke', 288],
+        ['Hidden Figures', 'Margot Lee Shetterly', 368], ['The Glass Universe', 'Dava Sobel', 336], ['Longitude', 'Dava Sobel', 184], ['Turn Left at Orion', 'Guy Consolmagno', 256]
+      ],
+      economics: [
+        ['General Theory of Employment', 'John Maynard Keynes', 472], ['Capitalism and Freedom', 'Milton Friedman', 208], ['Free to Choose', 'Milton Friedman', 338], ['The Road to Serfdom', 'F. A. Hayek', 284],
+        ['Development as Freedom', 'Amartya Sen', 366], ['Good Economics for Hard Times', 'Banerjee & Duflo', 416], ['Doughnut Economics', 'Kate Raworth', 320], ['The Value of Everything', 'Mariana Mazzucato', 384],
+        ['Debt: The First 5,000 Years', 'David Graeber', 544], ['Flash Boys', 'Michael Lewis', 274], ['Liar’s Poker', 'Michael Lewis', 249], ['Security Analysis', 'Graham & Dodd', 700],
+        ['Common Stocks & Uncommon Profits', 'Philip Fisher', 320], ['One Up On Wall Street', 'Peter Lynch', 304], ['A Random Walk', 'Burton Malkiel', 464], ['The Black Swan', 'Nassim Nicholas Taleb', 444],
+        ['Antifragile', 'Nassim Nicholas Taleb', 519], ['Skin in the Game', 'Nassim Nicholas Taleb', 304], ['Irrational Exuberance', 'Robert J. Shiller', 392], ['Against the Gods', 'Peter L. Bernstein', 383]
+      ],
+      poetry: [
+        ['The Prelude', 'William Wordsworth', 640], ['Lyrical Ballads', 'Wordsworth & Coleridge', 240], ['Songs of Innocence & Exp.', 'William Blake', 160], ['Keats: Complete Poems', 'John Keats', 768],
+        ['Shelley’s Poetry & Prose', 'Percy Bysshe Shelley', 768], ['Four Quartets', 'T. S. Eliot', 64], ['Selected Poems of Neruda', 'Pablo Neruda', 512], ['The Sun and Her Flowers', 'Rupi Kaur', 256],
+        ['Night Sky with Exit Wounds', 'Ocean Vuong', 96], ['Citizen: An American Lyric', 'Claudia Rankine', 169], ['Book of Disquiet', 'Fernando Pessoa', 544], ['The Rubáiyát', 'Omar Khayyám', 128],
+        ['Beowulf', 'Seamus Heaney (Tr.)', 256], ['Sir Gawain & Green Knight', 'Simon Armitage (Tr.)', 192], ['Metamorphoses', 'Ovid', 656], ['Canterbury Tales', 'Geoffrey Chaucer', 528],
+        ['Faust', 'Johann Wolfgang von Goethe', 512], ['Eugene Onegin', 'Alexander Pushkin', 256], ['Haiku: Classic Anthology', 'Matsuo Bashō', 176], ['100 Poems from the Japanese', 'Kenneth Rexroth', 160]
+      ],
+      geography: [
+        ['The Geography of Bliss', 'Eric Weiner', 329], ['Guns, Germs & Steel Atlas', 'Jared Diamond', 528], ['Around the World in 80 Maps', 'Jeremy Harwood', 192], ['Maphead', 'Ken Jennings', 288],
+        ['Phantom Islands', 'Dirk Liesemer', 192], ['The Edge of the World', 'Michael Pye', 400], ['Rivers of Power', 'Laurence C. Smith', 368], ['Water: A Biography', 'Giulio Boccaletti', 416],
+        ['Cadillac Desert', 'Marc Reisner', 582], ['The Control of Nature', 'John McPhee', 272], ['Annals of the Former World', 'John McPhee', 696], ['Plate Tectonics', 'Naomi Oreskes', 448],
+        ['World Regional Geography', 'Lydia Mihelić Pulsipher', 672], ['Introduction to Geography', 'Arthur Getis', 528], ['GIS Fundamentals', 'Paul Bolstad', 764], ['Remote Sensing of Environment', 'John R. Jensen', 613],
+        ['Monsoon', 'Robert D. Kaplan', 384], ['Silk Road: An Atlas', 'Susan Whitfield', 256], ['The Himalaya: A Natural History', 'Karan Singh', 320], ['Oceanography', 'Tom Garrison', 640]
+      ],
+      rnd: [
+        ['Creative Selection', 'Ken Kocienda', 304], ['The Mythical Man-Month', 'Frederick P. Brooks', 336], ['Accelerate', 'Nicole Forsgren', 288], ['Team Topologies', 'Matthew Skelton', 240],
+        ['Build: Unorthodox Guide', 'Tony Fadell', 416], ['The Innovators', 'Walter Isaacson', 560], ['Managing the R&D Process', 'Philip Roussel', 256], ['Open Innovation', 'Henry Chesbrough', 272],
+        ['R&D Strategy & Management', 'Robert Szakonyi', 384], ['Technological Revolutions', 'Carlota Perez', 224], ['The Nature of Technology', 'W. Brian Arthur', 256], ['Diffusion of Innovations', 'Everett M. Rogers', 576],
+        ['Reinventing Discovery', 'Michael Nielsen', 272], ['The Structure of Scientific Rev.', 'Thomas S. Kuhn', 264], ['Advice for a Young Investigator', 'Santiago Ramón y Cajal', 176], ['Letters to a Young Scientist', 'E. O. Wilson', 256],
+        ['Lab Girl', 'Hope Jahren', 304], ['The Second Machine Age', 'Brynjolfsson & McAfee', 336], ['Designing Your Life', 'Bill Burnett', 272], ['Sprint', 'Jake Knapp', 288]
+      ],
+      publications: [
+        ['Visual Explanations', 'Edward R. Tufte', 156], ['Beautiful Evidence', 'Edward R. Tufte', 213], ['The Book: A Cover-to-Cover', 'Keith Houston', 448], ['Elements of Typographic Style', 'Robert Bringhurst', 398],
+        ['Thinking with Type', 'Ellen Lupton', 224], ['Designing Books', 'Jost Hochuli', 112], ['The Copyeditor’s Handbook', 'Amy Einsohn', 592], ['Dryer’s English', 'Benjamin Dreyer', 320],
+        ['How to Read a Paper', 'Trisha Greenhalgh', 280], ['Write It Up', 'Paul J. Silvia', 224], ['Publishing Research', 'John Swales', 312], ['Academic Publishing', 'John B. Thompson', 488],
+        ['Merchants of Culture', 'John B. Thompson', 432], ['Journalology', 'David Moher', 240], ['Peer Review & Manuscript Prep.', 'Irene Hames', 312], ['The Scientist’s Guide to Writing', 'Stephen B. Heard', 320],
+        ['Trees, Maps, and Theorems', 'Jean-luc Doumont', 192], ['Houston, We Have a Narrative', 'Randy Olson', 256], ['Oxford Guide to Plain English', 'Martin Cutts', 240], ['Editing by Design', 'Jan V. White', 256]
+      ]
+    };
+
+    RACKS.forEach(r => {
+      const extra = MORE_BOOKS[r.id] || [];
+      extra.forEach((item, i) => {
+        const pair = SLIM_PALETTE[(r.code.charCodeAt(0) + i) % SLIM_PALETTE.length];
+        r.books.push({ title: item[0], author: item[1], pages: item[2], color: pair[0], spineText: pair[1] });
+      });
+    });
+
+    // Flatten books with exact Shelf & Spot coordinates
+    const ALL_BOOKS = [];
+    RACKS.forEach(rack => {
+      const splitIdx = Math.ceil(rack.books.length / 2);
+      rack.books.forEach((b, idx) => {
+        const shelf = idx < splitIdx ? 1 : 2;
+        const spot = idx < splitIdx ? idx + 1 : idx - splitIdx + 1;
+        const id = `${rack.id}-${idx}`;
+        ALL_BOOKS.push({
+          ...b,
+          id,
+          rackId: rack.id,
+          rackCode: rack.code,
+          rackName: rack.name,
+          wing: rack.wing,
+          shelf,
+          spot,
+          heightPx: 204 + ((idx * 17 + rack.code.charCodeAt(0)) % 42),
+          widthPx: b.pages > 800 ? 44 : b.pages > 450 ? 38 : 32
+        });
+      });
+    });
+
+    // Safe persistent state
+    let state = {
+      view: 'racks',
+      genreFilter: 'all',
+      displayMode: 'racks',
+      searchQuery: '',
+      highlightedBookId: null,
+      myShelf: ['maths-0', 'comics-0', 'science-0'],
+      bookmarks: { 'maths-0': 14 },
+      progress: {},
+      readerFontPx: 16,
+      readerZoom: 100,
+      lastReadBookId: 'maths-0',
+      readerBookId: null,
+      readerPage: 1
+    };
+
+    try {
+      const saved = localStorage.getItem('shelfie_conservatory_v1');
+      if (saved) {
+        const parsed = JSON.parse(saved);
+        state = { ...state, ...parsed, readerBookId: null };
+        if (!state.progress) state.progress = {};
+        if (!state.bookmarks) state.bookmarks = {};
+      }
+    } catch (e) {}
+
+    function saveState() {
+      try {
+        localStorage.setItem('shelfie_conservatory_v1', JSON.stringify({
+          myShelf: state.myShelf,
+          bookmarks: state.bookmarks,
+          progress: state.progress,
+          readerFontPx: state.readerFontPx,
+          readerZoom: state.readerZoom,
+          lastReadBookId: state.lastReadBookId
+        }));
+      } catch (e) {}
+    }
+
+    function applyReaderViewPrefs() {
+      const fontPx = Math.max(12, Math.min(24, state.readerFontPx || 16));
+      const zoomPct = Math.max(70, Math.min(160, state.readerZoom || 100));
+      state.readerFontPx = fontPx;
+      state.readerZoom = zoomPct;
+      const stage = document.getElementById('reader-zoom-stage');
+      if (stage) {
+        stage.style.setProperty('--reader-font-size', `${fontPx}px`);
+        stage.style.zoom = `${zoomPct}%`;
+      }
+      const fLbl = document.getElementById('reader-font-label');
+      if (fLbl) fLbl.textContent = `${fontPx}px`;
+      const zLbl = document.getElementById('reader-zoom-label');
+      if (zLbl) zLbl.textContent = `${zoomPct}%`;
+    }
+
+    function adjustReaderFont(delta) {
+      state.readerFontPx = Math.max(12, Math.min(24, (state.readerFontPx || 16) + delta));
+      saveState();
+      applyReaderViewPrefs();
+    }
+
+    function adjustReaderZoom(delta) {
+      state.readerZoom = Math.max(70, Math.min(160, (state.readerZoom || 100) + delta));
+      saveState();
+      applyReaderViewPrefs();
+    }
+
+    function resetReaderZoom() {
+      state.readerZoom = 100;
+      saveState();
+      applyReaderViewPrefs();
+    }
+
+    // Genre-Specific Page Content Engine (supports 100 to 1,500+ pages!)
+    function getBookChapters(book) {
+      const total = book.pages;
+      const p1 = Math.max(3, Math.floor(total * 0.04));
+      const p2 = Math.max(p1 + 5, Math.floor(total * 0.24));
+      const p3 = Math.max(p2 + 5, Math.floor(total * 0.48));
+      const p4 = Math.max(p3 + 5, Math.floor(total * 0.72));
+      const p5 = Math.max(p4 + 5, Math.floor(total * 0.88));
+      if (book.rackId === 'maths') {
+        return [
+          { title: 'Title & Ex-Libris', page: 1 },
+          { title: 'Index & Formula Reference', page: 2 },
+          { title: 'Ch. 1: Foundations & Limits', page: p1 },
+          { title: 'Ch. 2: Differential Calculus', page: p2 },
+          { title: 'Ch. 3: Vector Spaces & Matrices', page: p3 },
+          { title: 'Ch. 4: Transforms & Series', page: p4 },
+          { title: 'Appendix: Important Theorems', page: p5 }
+        ];
+      }
+      if (book.rackId === 'comics') {
+        return [
+          { title: 'Cover & Credits', page: 1 },
+          { title: 'Issue Index & Cast', page: 2 },
+          { title: 'Act I: Midnight Watch', page: p1 },
+          { title: 'Act II: Horizon Voyage', page: p2 },
+          { title: 'Act III: The Turning', page: p3 },
+          { title: 'Act IV: Climax Panels', page: p4 },
+          { title: 'Creator Sketchbook', page: p5 }
+        ];
+      }
+      return [
+        { title: 'Title & Call Plate', page: 1 },
+        { title: 'Table of Contents', page: 2 },
+        { title: 'Chapter 1: First Principles', page: p1 },
+        { title: 'Chapter 2: Core Architecture', page: p2 },
+        { title: 'Chapter 3: Applied Case Studies', page: p3 },
+        { title: 'Chapter 4: Synthesis', page: p4 },
+        { title: 'Index & References', page: p5 }
+      ];
+    }
+
+    function renderBookPageHTML(book, pageNum) {
+      if (pageNum < 1 || pageNum > book.pages) {
+        return `<div class="h-full flex items-center justify-center text-light-on-surface-variant font-label text-label-sm">End of Volume</div>`;
+      }
+      const chapters = getBookChapters(book);
+
+      // Page 1: Title & Ex-Libris
+      if (pageNum === 1) {
+        return `
+          <div class="flex flex-col items-center justify-center text-center h-full gap-gutter-md py-gutter-lg">
+            <span class="font-mono text-mono-sm uppercase tracking-widest text-light-secondary">Gen-z Library Edition</span>
+            <div class="w-16 h-0.5 bg-brass"></div>
+            <h3 class="font-display text-headline-lg text-light-on-surface">${book.title}</h3>
+            <p class="font-body text-body-lg text-light-on-surface-variant">by ${book.author}</p>
+            <div class="mt-gutter-md rounded-lg border border-parchment-edge bg-light-surface-container-low px-gutter-lg py-gutter-md">
+              <p class="font-mono text-mono-sm text-light-on-surface">Call No: RACK-${book.rackCode} · SH-${book.shelf} · SP-${book.spot}</p>
+              <p class="font-label text-label-sm text-light-on-surface-variant mt-1">${book.rackName} · ${book.pages} Pages</p>
+            </div>
+          </div>
+          <div class="text-center font-mono text-mono-sm text-light-on-surface-variant">i</div>
+        `;
+      }
+
+      // Page 2: Index / Table of Contents
+      if (pageNum === 2) {
+        return `
+          <div class="flex flex-col gap-gutter-md">
+            <div class="border-b border-parchment-edge pb-gutter-sm">
+              <span class="font-mono text-mono-sm text-light-secondary uppercase">Index &amp; Contents</span>
+              <h4 class="font-headline text-headline-md text-light-on-surface">${book.title}</h4>
+            </div>
+            <div class="flex flex-col gap-gutter-xs">
+              ${chapters.map(ch => `
+                <button type="button" onclick="jumpToPage(${ch.page})" class="flex items-center justify-between rounded px-gutter-sm py-gutter-xs text-left hover:bg-parchment-edge/60 transition-colors">
+                  <span class="font-body text-body-md text-light-on-surface">${ch.title}</span>
+                  <span class="font-mono text-mono-sm text-light-primary">p. ${ch.page}</span>
+                </button>
+              `).join('')}
+            </div>
+          </div>
+          <div class="text-right font-mono text-mono-sm text-light-on-surface-variant">2</div>
+        `;
+      }
+
+      // Genre-specific pages 3..book.pages
+      if (book.rackId === 'maths') {
+        const mathFormulas = [
+          { name: 'Euler’s Identity & Complex Exponential', eq: 'e^(i·θ) = cos(θ) + i·sin(θ)   ⇒   e^(iπ) + 1 = 0', note: 'Links five fundamental constants in complex analysis and harmonic series.' },
+          { name: 'Taylor Series Expansion', eq: 'f(x) = Σ [f⁽ⁿ⁾(a) / n!] · (x − a)ⁿ   (n = 0 to ∞)', note: 'Approximates smooth analytic functions around a neighborhood x = a.' },
+          { name: 'Generalized Stokes’ Theorem', eq: '∫_∂Ω ω = ∫_Ω dω', note: 'Unifies Green’s theorem, Kelvin–Stokes, and the Divergence theorem.' },
+          { name: 'Fourier Transform Pair', eq: 'F(ω) = ∫ f(t)·e^(−iωt) dt   (−∞ to +∞)', note: 'Decomposes time-domain signals into frequency spectra.' },
+          { name: 'Eigenvalue Characteristic Equation', eq: 'det(A − λI) = 0   ⇒   Av = λv', note: 'Determines invariant directions and scaling factors of linear operators.' }
+        ];
+        const f = mathFormulas[pageNum % mathFormulas.length];
+        const activeCh = [...chapters].reverse().find(c => pageNum >= c.page) || chapters[2];
+        return `
+          <div class="flex flex-col gap-gutter-md">
+            <div class="flex items-center justify-between border-b border-parchment-edge pb-gutter-xs">
+              <span class="font-label text-label-sm text-light-on-surface-variant">${activeCh.title}</span>
+              <span class="font-mono text-mono-sm text-light-secondary">§${Math.ceil(pageNum / 12)}.${(pageNum % 12) + 1}</span>
+            </div>
+            <h4 class="font-headline text-title-md text-light-on-surface">${f.name}</h4>
+            <div class="rounded-md border border-light-outline-variant bg-light-surface-container-low p-gutter-md">
+              <span class="block font-label text-label-sm text-light-primary mb-1">Important Formula</span>
+              <code class="block font-mono text-body-md text-light-on-surface">${f.eq}</code>
+            </div>
+            <p class="font-body text-body-md text-light-on-surface leading-relaxed">${f.note} On page ${pageNum}, we verify convergence criteria under Cauchy–Schwarz bounds and apply step-by-step substitution across boundary intervals.</p>
+            <p class="font-body text-body-md text-light-on-surface-variant">Worked Example ${pageNum}: Let u(x) = e^(2x) and evaluate the differential operator D²u − 4u = 0 across [0, π].</p>
+          </div>
+          <div class="flex justify-between font-mono text-mono-sm text-light-on-surface-variant pt-gutter-md">
+            <span>${book.title}</span>
+            <span>${pageNum}</span>
+          </div>
+        `;
+      }
+
+      if (book.rackId === 'comics') {
+        const isCyber = pageNum % 2 === 1;
+        const imgSrc = isCyber ? 'https://lh3.googleusercontent.com/aida/ALJJyrBYisAHBqY7HQ2fUcxUomi0JXTZ5o-ioz0lzicdiheUrteR6DHeLPuDZiezBbnZlbBVyYBAywLM97rNflWxxAalHgEExXtKAMRtBgT1ddNh_L-m_6Ae_LvJwJ6oreKDorC3e5wB7SdtyR1QJGoBVSh1_bWc8X5-9ZNgQ7sb3qdny8vwNHTCGxN-721xidHAP96doAkpk4JnNpDkyLf8dfhEc9Xfirvuxe3qQhy3uIqhT7gZ0mlkEKUlfWor' : 'https://lh3.googleusercontent.com/aida/ALJJyrDfGqtEB8rEz56jIbsZKaVjrMGowIh30vWuzp_DOM-R5IjHCe4YnKE2_zmXcADMC5XUEoqU3YtnU3n7E5e0aL7kw8CsevzYfQUi_0PgBJOuBr6xQluEw-pg7QM2lM4VfD-fhapCMMgRw50S79PQXeWqOHeRVYtR3iJ4qQmyZPxoeGbdKbIqKHRK9ZH7ndYCir0SS82b2sdGZFELnVRsi6KLw1r_IwX8Xft7NYdlCXXenU6Q78OajU1zPFb9Zh4wdg';
+        const sfx = isCyber ? 'KRAK-THOOM!' : 'WHOOOSH!';
+        const dialogue = isCyber
+          ? '“The signal came from Rack A, Shelf 2. Keep your eyes on the skyline!”'
+          : '“Chart the eastern current—the archive island lies just beyond the mist!”';
+        return `
+          <div class="flex flex-col gap-gutter-sm h-full">
+            <div class="flex items-center justify-between">
+              <span class="font-mono text-mono-sm text-light-secondary">ISSUE #${Math.ceil(pageNum / 24)} · PANEL ${pageNum}</span>
+              <span class="comic-sfx-float rounded bg-light-secondary px-gutter-sm py-0.5 font-display text-label-sm text-light-on-secondary shadow">${sfx}</span>
+            </div>
+            <div class="comic-panel-anim relative overflow-hidden rounded-lg border-2 border-light-on-surface shadow-md">
+              <img src="${imgSrc}" alt="Comic book panel illustration" class="h-56 w-full object-cover">
+              <div class="absolute bottom-3 left-3 right-3 rounded-lg border-2 border-light-on-surface bg-parchment/95 px-gutter-md py-gutter-sm shadow">
+                <p class="font-body text-body-md font-semibold text-light-on-surface">${dialogue}</p>
+              </div>
+            </div>
+            <p class="font-body text-body-md text-light-on-surface-variant italic mt-1">Narrator: Page ${pageNum} of ${book.pages} — ${book.author}'s signature ink pacing drives the scene forward.</p>
+          </div>
+          <div class="text-right font-mono text-mono-sm text-light-on-surface-variant">${pageNum}</div>
+        `;
+      }
+
+      if (book.rackId === 'poetry') {
+        return `
+          <div class="flex flex-col justify-center items-center text-center gap-gutter-md h-full py-gutter-md">
+            <span class="font-mono text-mono-sm text-light-secondary uppercase">Canto ${Math.ceil(pageNum / 8)} · Stanza ${pageNum}</span>
+            <h4 class="font-headline text-title-md text-light-on-surface">${book.title}</h4>
+            <div class="font-headline text-body-lg italic text-light-on-surface leading-loose max-w-sm">
+              “Through sunlit leaves the quiet river bends,<br>
+              Where memory and morning light align;<br>
+              Each turned leaf a whispered song extends,<br>
+              And binds the fleeting hour to a line.”
+            </div>
+            <span class="font-label text-label-sm text-light-on-surface-variant">— ${book.author}</span>
+          </div>
+          <div class="text-center font-mono text-mono-sm text-light-on-surface-variant">${pageNum}</div>
+        `;
+      }
+
+      if (['philosophy', 'medicine', 'arts', 'astronomy', 'economics'].includes(book.rackId)) {
+        const notes = {
+          philosophy: { label: 'Socratic Thesis', box: 'Virtue (ἀρετή) is the mean between excess and deficiency, cultivated through deliberate habit.' },
+          medicine: { label: 'Clinical Physiology', box: 'CO = HR × SV  |  Mean Arterial Pressure = DBP + ⅓(SBP − DBP)' },
+          arts: { label: 'Spatial Proportion', box: 'Golden Ratio φ = 1.61803  |  Grid Module: 8px baseline × 12-column rhythm' },
+          astronomy: { label: 'Orbital Mechanics', box: 'T² = (4π² / GM) · a³   |   Escape Velocity v_e = √(2GM / r)' },
+          economics: { label: 'Equilibrium & Value', box: 'MV = PQ   |   NPV = Σ [CF_t / (1 + r)^t] − C₀' }
+        }[book.rackId];
+        const activeCh = [...chapters].reverse().find(c => pageNum >= c.page) || chapters[2];
+        return `
+          <div class="flex flex-col gap-gutter-md">
+            <div class="flex items-center justify-between border-b border-parchment-edge pb-gutter-xs">
+              <span class="font-label text-label-sm text-light-on-surface-variant">${activeCh.title}</span>
+              <span class="font-mono text-mono-sm text-light-secondary">p. ${pageNum} / ${book.pages}</span>
+            </div>
+            <p class="font-body text-body-md text-light-on-surface leading-relaxed">
+              <span class="float-left mr-2 font-display text-display-lg leading-none text-light-primary">${String.fromCharCode(65 + (pageNum % 26))}</span>
+              s presented in <em>${book.title}</em> by ${book.author}, page ${pageNum} develops the core ${book.rackName} framework with primary-source commentary.
+            </p>
+            <div class="rounded-md border border-light-outline-variant bg-light-surface-container-low p-gutter-md">
+              <span class="block font-label text-label-sm text-light-primary mb-1">${notes.label}</span>
+              <code class="block font-mono text-mono-sm text-light-on-surface">${notes.box}</code>
+            </div>
+          </div>
+          <div class="flex justify-between font-mono text-mono-sm text-light-on-surface-variant pt-gutter-md">
+            <span>${book.author}</span>
+            <span>${pageNum}</span>
+          </div>
+        `;
+      }
+
+      if (book.rackId === 'geography') {
+        const activeCh = [...chapters].reverse().find(c => pageNum >= c.page) || chapters[2];
+        const coords = [
+          { region: 'Himalayan Orographic Belt', lat: '27.9881° N, 86.9250° E', climate: 'Alpine Tundra (ET) · Convergent Plate Boundary' },
+          { region: 'Amazon Equatorial Basin', lat: '3.4653° S, 62.2159° W', climate: 'Tropical Rainforest (Af) · Intertropical Convergence' },
+          { region: 'Mediterranean Strait of Gibraltar', lat: '35.9667° N, 5.4833° W', climate: 'Hot-Summer Mediterranean (Csa) · Maritime Choke Point' },
+          { region: 'East African Rift Valley', lat: '0.2827° S, 36.0667° E', climate: 'Tropical Savanna (Aw) · Divergent Continental Rift' }
+        ][pageNum % 4];
+        return `
+          <div class="flex flex-col gap-gutter-sm">
+            <div class="flex items-center justify-between border-b border-parchment-edge pb-gutter-xs">
+              <span class="font-label text-label-sm text-light-on-surface-variant">${activeCh.title}</span>
+              <span class="font-mono text-mono-sm text-light-secondary">PLATE ${pageNum}</span>
+            </div>
+            <h4 class="font-headline text-title-md text-light-on-surface">${coords.region}</h4>
+            <div class="rounded-lg border border-parchment-edge bg-light-surface-container-low p-gutter-sm">
+              <svg viewBox="0 0 320 110" class="w-full h-24" aria-hidden="true">
+                <path d="M10 90 Q 80 20, 160 65 T 310 35" fill="none" stroke="#013A29" stroke-width="2" />
+                <path d="M10 100 Q 95 45, 175 80 T 310 55" fill="none" stroke="#A23E18" stroke-width="1.5" stroke-dasharray="4 3" />
+                <circle cx="160" cy="65" r="4" fill="#B58938" />
+                <circle cx="285" cy="24" r="14" fill="none" stroke="#3B2416" stroke-width="1.2" />
+                <path d="M285 13 L285 35 M274 24 L296 24" stroke="#3B2416" stroke-width="1.2" />
+              </svg>
+              <p class="font-mono text-mono-sm text-light-primary text-center mt-1">${coords.lat}</p>
+            </div>
+            <p class="font-body text-body-md text-light-on-surface leading-relaxed">
+              <strong>Classification:</strong> ${coords.climate}. In <em>${book.title}</em>, ${book.author} maps how terrain, river basins, and tradewinds shape human settlement.
+            </p>
+          </div>
+          <div class="flex justify-between font-mono text-mono-sm text-light-on-surface-variant pt-gutter-sm">
+            <span>${book.author}</span>
+            <span>${pageNum}</span>
+          </div>
+        `;
+      }
+
+      // Science / Engineering / Fiction / History / Self-Growth
+      const activeCh = [...chapters].reverse().find(c => pageNum >= c.page) || chapters[2];
+      const isTech = ['science', 'cs', 'mechanical', 'electrical', 'electronics', 'civil'].includes(book.rackId);
+      return `
+        <div class="flex flex-col gap-gutter-md">
+          <div class="flex items-center justify-between border-b border-parchment-edge pb-gutter-xs">
+            <span class="font-label text-label-sm text-light-on-surface-variant">${activeCh.title}</span>
+            <span class="font-mono text-mono-sm text-light-secondary">p. ${pageNum} / ${book.pages}</span>
+          </div>
+          <p class="font-body text-body-md text-light-on-surface leading-relaxed">
+            <span class="float-left mr-2 font-display text-display-lg leading-none text-light-primary">${String.fromCharCode(65 + (pageNum % 26))}</span>
+            s explored in <em>${book.title}</em> by ${book.author}, this section (page ${pageNum}) examines how core principles translate into lasting real-world insight within ${book.rackName}.
+          </p>
+          ${isTech ? `
+            <div class="rounded-md border border-light-outline-variant bg-light-surface-container-low p-gutter-md">
+              <span class="block font-label text-label-sm text-light-primary mb-1">Technical Note · ${book.rackName}</span>
+              <code class="block font-mono text-mono-sm text-light-on-surface">ΔE = η · (Q_in − Q_out)  |  Complexity: O(n log n)</code>
+            </div>
+          ` : `
+            <blockquote class="border-l-2 border-brass pl-gutter-md italic font-headline text-body-lg text-light-on-surface-variant">
+              “Every well-crafted page is a doorway into another century, discipline, or mind.”
+            </blockquote>
+          `}
+          <p class="font-body text-body-md text-light-on-surface-variant">
+            Continue turning through all ${book.pages} pages or open the Index drawer to jump directly to any chapter.
+          </p>
+        </div>
+        <div class="flex justify-between font-mono text-mono-sm text-light-on-surface-variant pt-gutter-md">
+          <span>${book.author}</span>
+          <span>${pageNum}</span>
+        </div>
+      `;
+    }
+
+    const SECTIONS = [
+      { id: 'stem', name: 'STEM & Pure Sciences', desc: 'Physics, mathematics, astronomy, and earth sciences', rackIds: ['science', 'maths', 'astronomy', 'geography'] },
+      { id: 'engineering', name: 'Engineering & Computing', desc: 'Algorithms, hardware, power systems, and civil structures', rackIds: ['cs', 'mechanical', 'electrical', 'electronics', 'civil'] },
+      { id: 'research', name: 'Research & Academic Publishing', desc: 'R&D innovation, lab methodology, and scholarly publications', rackIds: ['rnd', 'publications'] },
+      { id: 'literature', name: 'Literature, Arts & Comics', desc: 'Graphic novels, world fiction, poetry, and visual arts', rackIds: ['comics', 'fiction', 'arts', 'poetry'] },
+      { id: 'humanities', name: 'Humanities, History & Growth', desc: 'Civilizations, philosophy, and personal mastery', rackIds: ['history', 'philosophy', 'growth'] },
+      { id: 'professions', name: 'Medicine & Economics', desc: 'Clinical anatomy, pathology, markets, and policy', rackIds: ['medicine', 'economics'] }
+    ];
+
+    function getSectionForRack(rackId) {
+      return SECTIONS.find(s => s.rackIds.includes(rackId)) || { name: 'General Collection' };
+    }
+
+    // Render Sidebar Genre List grouped by Section
+    function renderSidebarGenres() {
+      const container = document.getElementById('genre-sidebar-list');
+      container.innerHTML = SECTIONS.map(sec => {
+        const secRacks = sec.rackIds.map(id => RACKS.find(r => r.id === id)).filter(Boolean);
+        return `
+          <div class="flex flex-col gap-gutter-xs mt-gutter-xs first:mt-0">
+            <span class="px-gutter-sm pt-gutter-xs font-mono text-[10px] uppercase tracking-wider text-light-secondary">${sec.name}</span>
+            ${secRacks.map(r => {
+              const active = state.view === 'racks' && state.genreFilter === r.id;
+              return `
+                <button type="button" onclick="selectGenre('${r.id}')" class="flex items-center justify-between rounded-md px-gutter-md py-gutter-xs text-left transition-colors ${active ? 'bg-light-surface-variant text-light-primary font-semibold' : 'text-light-on-surface hover:bg-light-surface-container'}">
+                  <span class="flex items-center gap-gutter-sm truncate">
+                    <span class="font-mono text-mono-sm text-light-secondary">${r.code}</span>
+                    <span class="font-label text-label-sm truncate">${r.name}</span>
+                  </span>
+                  <span class="font-mono text-mono-sm text-light-on-surface-variant">${r.books.length}</span>
+                </button>
+              `;
+            }).join('')}
+          </div>
+        `;
+      }).join('');
+    }
+
+    // Update Sidebar Counts & Active Tab Styling
+    function updateSidebarStatus() {
+      document.getElementById('sidebar-shelf-count').textContent = state.myShelf.length;
+      document.getElementById('sidebar-bookmark-count').textContent = Object.keys(state.bookmarks).length;
+      document.querySelectorAll('.nav-view-btn').forEach(btn => {
+        const isActive = btn.dataset.view === state.view;
+        btn.className = isActive
+          ? 'nav-view-btn flex items-center justify-between rounded-md bg-light-primary px-gutter-md py-gutter-sm text-light-on-primary text-left'
+          : 'nav-view-btn flex items-center justify-between rounded-md px-gutter-md py-gutter-sm text-light-on-surface hover:bg-light-surface-container text-left';
+      });
+    }
+
+    // Render Realistic Walnut Bookcases
+    function renderMainContent() {
+      updateSidebarStatus();
+      renderSidebarGenres();
+      const area = document.getElementById('main-content-area');
+      const statusEl = document.getElementById('catalog-status');
+      const resetBtn = document.getElementById('reset-filter-btn');
+
+      if (state.view === 'reading-room') {
+        const book = ALL_BOOKS.find(b => b.id === state.lastReadBookId) || ALL_BOOKS[0];
+        const resumePg = state.progress[book.id] || state.bookmarks[book.id] || 1;
+        statusEl.textContent = `Reading Room · Currently reading ${book.title}`;
+        area.innerHTML = `
+          <section class="rounded-xl border border-light-outline-variant bg-light-surface-container-lowest p-gutter-xl shadow-sm flex flex-col md:flex-row items-center justify-between gap-gutter-lg">
+            <div class="flex flex-col gap-gutter-sm max-w-xl">
+              <span class="font-mono text-mono-sm text-light-secondary uppercase">Active Reading Desk</span>
+              <h2 class="font-headline text-headline-lg text-light-on-surface">${book.title}</h2>
+              <p class="font-body text-body-md text-light-on-surface-variant">By ${book.author} · ${book.rackName} · Saved at Page ${resumePg} of ${book.pages}</p>
+              <div class="flex flex-wrap gap-gutter-sm mt-gutter-sm">
+                <button type="button" onclick="openReader('${book.id}', ${resumePg})" class="inline-flex items-center gap-gutter-sm rounded-md bg-light-primary px-gutter-lg py-gutter-sm font-label text-label-lg text-light-on-primary hover:bg-light-primary-container">
+                  <span class="material-symbols-outlined text-title-md">menu_book</span>
+                  <span>${resumePg > 1 ? `Resume Page ${resumePg}` : 'Continue Reading'}</span>
+                </button>
+                <button type="button" onclick="locateBookOnRack('${book.id}')" class="inline-flex items-center gap-gutter-sm rounded-md border border-light-outline-variant bg-light-surface-container-low px-gutter-lg py-gutter-sm font-label text-label-lg text-light-on-surface hover:bg-light-surface-container">
+                  <span class="material-symbols-outlined text-title-md">my_location</span>
+                  <span>Locate on Rack ${book.rackCode}</span>
+                </button>
+              </div>
+            </div>
+            <div class="rounded-lg bg-walnut-deep p-gutter-lg text-parchment shadow-lg flex items-center gap-gutter-md">
+              <div style="background-color:${book.color};color:${book.spineText};height:160px;width:44px" class="book-spine rounded-t-sm flex items-center justify-center px-1">
+                <span class="text-[11px] font-bold [writing-mode:vertical-rl] rotate-180 truncate">${book.title}</span>
+              </div>
+              <div>
+                <p class="font-mono text-mono-sm text-brass-light">RACK ${book.rackCode}</p>
+                <p class="font-body text-body-md">Shelf ${book.shelf} · Spot ${book.spot}</p>
+                <p class="font-label text-label-sm text-parchment-edge mt-1">${book.wing}</p>
+              </div>
+            </div>
+          </section>
+        `;
+        return;
+      }
+
+      if (state.view === 'bookmarks') {
+        const entries = Object.entries(state.bookmarks);
+        statusEl.textContent = `${entries.length} bookmarked volumes`;
+        area.innerHTML = entries.length === 0
+          ? `<p class="font-body text-body-md text-light-on-surface-variant">No bookmarks yet. Open any book and tap Bookmark to save your page.</p>`
+          : `<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter-lg">${entries.map(([id, pg]) => {
+              const b = ALL_BOOKS.find(x => x.id === id);
+              if (!b) return '';
+              return renderFolioCard(b, `Bookmarked at Page ${pg} of ${b.pages}`);
+            }).join('')}</div>`;
+        return;
+      }
+
+      if (state.view === 'floor-map') {
+        statusEl.textContent = `Conservatory Floor Map · 11 Racks across 4 Wings`;
+        area.innerHTML = `
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg">
+            ${RACKS.map(r => `
+              <div class="rounded-xl border border-light-outline-variant bg-light-surface-container-lowest p-gutter-lg shadow-sm flex items-center justify-between gap-gutter-md">
+                <div class="flex items-center gap-gutter-md">
+                  <span class="brass-plaque flex h-12 w-12 items-center justify-center rounded-md font-display text-headline-md text-walnut-deep font-bold">${r.code}</span>
+                  <div>
+                    <h3 class="font-headline text-title-md text-light-on-surface">${r.name}</h3>
+                    <p class="font-body text-body-md text-light-on-surface-variant">${r.wing} · ${r.books.length} volumes</p>
+                  </div>
+                </div>
+                <button type="button" onclick="selectGenre('${r.id}')" class="rounded-md bg-light-primary px-gutter-md py-gutter-xs font-label text-label-sm text-light-on-primary">Walk to Rack</button>
+              </div>
+            `).join('')}
+          </div>
+        `;
+        return;
+      }
+
+      if (state.view === 'my-shelf') {
+        const savedBooks = ALL_BOOKS.filter(b => state.myShelf.includes(b.id));
+        statusEl.textContent = `${savedBooks.length} volumes on My Shelf`;
+        area.innerHTML = `<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter-lg">${savedBooks.map(b => renderFolioCard(b)).join('')}</div>`;
+        return;
+      }
+
+      // Default View: Racks (Wood Shelves or Folio Cards)
+      const q = state.searchQuery.trim().toLowerCase();
+      const filteredRacks = RACKS.filter(r => state.genreFilter === 'all' || r.id === state.genreFilter).map(r => {
+        const books = ALL_BOOKS.filter(b => b.rackId === r.id && (!q || b.title.toLowerCase().includes(q) || b.author.toLowerCase().includes(q) || b.rackName.toLowerCase().includes(q) || (`rack ${b.rackCode}`).toLowerCase().includes(q)));
+        return { ...r, filteredBooks: books };
+      }).filter(r => r.filteredBooks.length > 0);
+
+      const totalShown = filteredRacks.reduce((acc, r) => acc + r.filteredBooks.length, 0);
+      statusEl.textContent = `${totalShown} volumes across ${filteredRacks.length} walnut racks`;
+      resetBtn.classList.toggle('hidden', state.genreFilter === 'all' && !q);
+
+      if (state.displayMode === 'covers') {
+        const flatBooks = filteredRacks.flatMap(r => r.filteredBooks);
+        area.innerHTML = `<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter-lg">${flatBooks.map(b => renderFolioCard(b)).join('')}</div>`;
+        return;
+      }
+
+      area.innerHTML = SECTIONS.map(sec => {
+        const secRacks = sec.rackIds.map(id => filteredRacks.find(r => r.id === id)).filter(Boolean);
+        if (secRacks.length === 0) return '';
+        const secVolumes = secRacks.reduce((sum, r) => sum + r.filteredBooks.length, 0);
+        return `
+          <div class="flex flex-col gap-gutter-lg">
+            <div class="flex flex-wrap items-center justify-between gap-gutter-sm border-b-2 border-brass/45 pb-gutter-sm pt-gutter-sm">
+              <div class="flex items-center gap-gutter-sm">
+                <span class="h-5 w-1.5 rounded-full bg-light-primary"></span>
+                <div>
+                  <h2 data-design-text-token="headline-md" class="font-display text-headline-md text-light-on-surface leading-tight">${sec.name}</h2>
+                  <p class="font-body text-body-md text-light-on-surface-variant">${sec.desc}</p>
+                </div>
+              </div>
+              <span class="rounded-full border border-light-outline-variant bg-light-surface-container-low px-gutter-md py-gutter-xs font-mono text-mono-sm text-light-on-surface-variant uppercase tracking-wider">
+                ${secRacks.map(r => 'Rack ' + r.code).join(' · ')} · ${secVolumes} volumes
+              </span>
+            </div>
+
+            ${secRacks.map(r => {
+              const shelf1 = r.filteredBooks.filter(b => b.shelf === 1);
+              const shelf2 = r.filteredBooks.filter(b => b.shelf === 2);
+              return `
+                <section id="rack-${r.id}" aria-label="Rack ${r.code}: ${r.name}" class="wood-case rack-scroll-3d rounded-xl p-gutter-lg lg:p-gutter-xl text-parchment">
+                  <header class="flex flex-wrap items-center justify-between gap-gutter-md mb-gutter-lg">
+                    <div class="flex items-center gap-gutter-md">
+                      <span class="brass-plaque flex h-12 w-12 shrink-0 items-center justify-center rounded-md font-display text-headline-md text-walnut-deep font-bold">${r.code}</span>
+                      <div>
+                        <span class="block font-mono text-[11px] uppercase tracking-wider text-brass-light">${sec.name}</span>
+                        <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-parchment">${r.name}</h3>
+                        <p data-design-text-token="body-md" class="font-body text-body-md text-parchment-edge">${r.tagline} · ${r.wing} · ${r.filteredBooks.length} volumes</p>
+                      </div>
+                    </div>
+                    <span data-design-text-token="mono-sm" class="rounded-full border border-brass/50 bg-walnut-deep/70 px-gutter-md py-gutter-xs font-mono text-mono-sm text-brass-light">RACK ${r.code}</span>
+                  </header>
+
+                  <div class="flex flex-col gap-gutter-lg">
+                    ${[1, 2].map(shelfNum => {
+                      const booksOnShelf = shelfNum === 1 ? shelf1 : shelf2;
+                      return `
+                        <div class="flex flex-col">
+                          <div class="shelf-cavity rounded-t-md px-gutter-sm pt-gutter-lg flex items-end gap-1 min-h-[258px] overflow-x-auto">
+                            ${booksOnShelf.map(b => `
+                              <button
+                                type="button"
+                                id="spine-${b.id}"
+                                onclick="openBookInspector('${b.id}')"
+                                title="${b.title} by ${b.author} (${b.pages}p)"
+                                aria-label="${b.title} by ${b.author}"
+                                style="height:${b.heightPx}px;background-color:${b.color};color:${b.spineText}"
+                                class="book-spine flex-1 min-w-[34px] rounded-t-sm px-1 py-3 flex items-center justify-center cursor-pointer focus-visible:outline-none ${state.highlightedBookId === b.id ? 'spotlight-pulse' : ''}"
+                              >
+                                <span class="max-h-full rotate-180 truncate font-label text-[13px] font-bold leading-tight [writing-mode:vertical-rl]">${b.title}</span>
+                              </button>
+                            `).join('')}
+                          </div>
+                          <div class="shelf-ledge h-4 rounded-b-sm"></div>
+                          <div class="mt-gutter-xs flex items-center justify-between px-gutter-xs">
+                            <span class="font-mono text-mono-sm text-brass-light uppercase">Shelf ${shelfNum}</span>
+                            <span class="font-label text-label-sm text-parchment-edge">${booksOnShelf.length} books</span>
+                          </div>
+                        </div>
+                      `;
+                    }).join('')}
+                  </div>
+                </section>
+              `;
+            }).join('')}
+          </div>
+        `;
+      }).join('');
+    }
+
+    function renderFolioCard(b, customSub = null) {
+      const savedPg = state.progress[b.id] || state.bookmarks[b.id] || 1;
+      const pct = savedPg > 1 ? Math.max(1, Math.round((savedPg / b.pages) * 100)) : 0;
+      const subText = customSub || `${b.author} · ${b.pages} pages${savedPg > 1 ? ` · p. ${savedPg} (${pct}%)` : ''}`;
+      return `
+        <article
+          data-component-id="card-action"
+          data-component-type="card"
+          data-component-variant="action"
+          class="rounded-lg border border-light-outline-variant bg-light-surface-container-lowest p-gutter-lg shadow-sm flex flex-col justify-between gap-gutter-md"
+        >
+          <header class="flex items-start gap-gutter-md">
+            <div style="background-color:${b.color}" class="h-16 w-6 shrink-0 rounded-sm border border-walnut-deep shadow-sm"></div>
+            <div class="min-w-0">
+              <span class="font-mono text-mono-sm text-light-secondary">Rack ${b.rackCode} · Shelf ${b.shelf} · Spot ${b.spot}</span>
+              <h3 data-design-text-token="title-md" class="font-headline text-title-md text-light-on-surface truncate">${b.title}</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">${subText}</p>
+            </div>
+          </header>
+          <footer class="flex items-center gap-gutter-sm pt-gutter-sm border-t border-light-outline-variant">
+            <button type="button" onclick="openReader('${b.id}', ${savedPg})" class="flex-1 rounded-md bg-light-primary px-gutter-md py-gutter-sm font-label text-label-sm text-light-on-primary hover:bg-light-primary-container">${savedPg > 1 ? `Resume p. ${savedPg}` : 'Read Book'}</button>
+            <button type="button" onclick="locateBookOnRack('${b.id}')" class="flex-1 rounded-md border border-light-outline-variant bg-light-surface-container-low px-gutter-md py-gutter-sm font-label text-label-sm text-light-on-surface hover:bg-light-surface-container">Rack Location</button>
+          </footer>
+        </article>
+      `;
+    }
+
+    // Actions
+    let activeInspectorBookId = null;
+
+    function openBookInspector(bookId) {
+      const book = ALL_BOOKS.find(b => b.id === bookId);
+      if (!book) return;
+      activeInspectorBookId = bookId;
+      const savedPg = state.progress[bookId] || state.bookmarks[bookId] || 1;
+      const bmPg = state.bookmarks[bookId];
+      document.getElementById('inspector-spine-preview').style.backgroundColor = book.color;
+      document.getElementById('inspector-genre-badge').textContent = `${book.rackName} · ${book.wing}`;
+      document.getElementById('inspector-title').textContent = book.title;
+      document.getElementById('inspector-author').textContent = `${book.author} · ${book.pages} pages${savedPg > 1 ? ` · Saved at p. ${savedPg}` : ''}`;
+      document.getElementById('inspector-location').textContent = `Rack ${book.rackCode} · Shelf ${book.shelf} · Spot ${book.spot}`;
+      document.getElementById('inspector-synopsis').textContent = `Full ${book.pages}-page ${book.rackName} edition with interactive index, genre-specific content, and animated page-turning.${bmPg ? ` Bookmarked at page ${bmPg}.` : ''}`;
+      document.getElementById('inspector-save-label').textContent = state.myShelf.includes(bookId) ? 'Saved' : 'Save';
+      const readSpan = document.querySelector('#inspector-read-btn span[data-design-text-token="label-lg"]');
+      if (readSpan) readSpan.textContent = savedPg > 1 ? `Resume p. ${savedPg}` : 'Read Book';
+      document.getElementById('book-action-dialog').showModal();
+    }
+
+    function locateBookOnRack(bookId) {
+      const book = ALL_BOOKS.find(b => b.id === bookId);
+      if (!book) return;
+      document.getElementById('book-action-dialog').close();
+      state.view = 'racks';
+      state.displayMode = 'racks';
+      state.genreFilter = 'all';
+      state.highlightedBookId = bookId;
+      renderMainContent();
+      setTimeout(() => {
+        const el = document.getElementById(`spine-${bookId}`);
+        if (el) el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      }, 60);
+    }
+
+    function openReader(bookId, startPage = 1) {
+      const book = ALL_BOOKS.find(b => b.id === bookId);
+      if (!book) return;
+      document.getElementById('book-action-dialog').close();
+      state.readerBookId = bookId;
+      state.lastReadBookId = bookId;
+      state.readerPage = Math.max(1, Math.min(book.pages, startPage % 2 === 0 ? startPage - 1 : startPage));
+      saveState();
+
+      document.getElementById('reader-book-title').textContent = book.title;
+      document.getElementById('reader-book-meta').textContent = `${book.author} · ${book.rackName} · Rack ${book.rackCode}, Shelf ${book.shelf}, Spot ${book.spot}`;
+      document.getElementById('reader-total-pages').textContent = `/ ${book.pages}`;
+      document.getElementById('reader-jump-input').max = book.pages;
+
+      // Build Index / TOC
+      const chapters = getBookChapters(book);
+      document.getElementById('reader-toc-list').innerHTML = chapters.map(ch => `
+        <button type="button" onclick="jumpToPage(${ch.page})" class="flex items-center justify-between rounded px-gutter-sm py-gutter-xs text-left hover:bg-parchment-edge/60">
+          <span class="font-body text-body-md text-light-on-surface truncate">${ch.title}</span>
+          <span class="font-mono text-mono-sm text-light-primary">${ch.page}</span>
+        </button>
+      `).join('');
+
+      renderReaderSpread();
+      applyReaderViewPrefs();
+      document.getElementById('book-reader-dialog').showModal();
+    }
+
+    function updateReaderBookmarkButton() {
+      const btn = document.getElementById('reader-bookmark-btn');
+      if (!btn || !state.readerBookId) return;
+      const bm = state.bookmarks[state.readerBookId];
+      const labelEl = btn.querySelector('span:last-child');
+      if (bm === state.readerPage) {
+        if (labelEl) labelEl.textContent = `Bookmarked p. ${bm}`;
+        btn.className = 'inline-flex items-center gap-gutter-xs rounded-md border border-brass-light bg-brass-light px-gutter-md py-gutter-xs font-label text-label-sm text-walnut-deep';
+      } else {
+        if (labelEl) labelEl.textContent = bm ? `Bookmark (Saved p. ${bm})` : 'Bookmark';
+        btn.className = 'inline-flex items-center gap-gutter-xs rounded-md border border-parchment-edge/30 bg-walnut-mid px-gutter-md py-gutter-xs font-label text-label-sm text-parchment hover:bg-walnut-light';
+      }
+    }
+
+    function trigger3DPageTurn(stageId, dir) {
+      if (!dir) return;
+      const stage = document.getElementById(stageId);
+      if (!stage) return;
+      const leaf = document.createElement('div');
+      leaf.className = `page-leaf-overlay ${dir === 'next' ? 'page-leaf-next' : 'page-leaf-prev'}`;
+      stage.appendChild(leaf);
+      setTimeout(() => leaf.remove(), 650);
+    }
+
+    function renderReaderSpread(direction = null) {
+      const book = ALL_BOOKS.find(b => b.id === state.readerBookId);
+      if (!book) return;
+      state.progress[state.readerBookId] = state.readerPage;
+      saveState();
+
+      const leftEl = document.getElementById('reader-left-page');
+      const rightEl = document.getElementById('reader-right-page');
+
+      leftEl.classList.remove('page-flip-next', 'page-flip-prev');
+      rightEl.classList.remove('page-flip-next', 'page-flip-prev');
+      void leftEl.offsetWidth;
+      if (direction === 'next') rightEl.classList.add('page-flip-next');
+      if (direction === 'prev') leftEl.classList.add('page-flip-prev');
+      trigger3DPageTurn('reader-zoom-stage', direction);
+
+      const pLeft = state.readerPage;
+      const pRight = state.readerPage + 1;
+      leftEl.innerHTML = renderBookPageHTML(book, pLeft);
+      rightEl.innerHTML = renderBookPageHTML(book, pRight);
+
+      document.getElementById('reader-jump-input').value = pLeft;
+      document.getElementById('reader-spread-indicator').textContent = pRight <= book.pages ? `Pages ${pLeft} – ${pRight}` : `Page ${pLeft}`;
+      document.getElementById('reader-prev-btn').disabled = pLeft <= 1;
+      document.getElementById('reader-next-btn').disabled = pLeft + 2 > book.pages;
+      updateReaderBookmarkButton();
+    }
+
+    function jumpToPage(pageNum) {
+      const book = ALL_BOOKS.find(b => b.id === state.readerBookId);
+      if (!book) return;
+      const clamped = Math.max(1, Math.min(book.pages, parseInt(pageNum, 10) || 1));
+      state.readerPage = clamped % 2 === 0 ? clamped - 1 : clamped;
+      renderReaderSpread('next');
+    }
+
+    function selectGenre(genreId) {
+      state.view = 'racks';
+      state.genreFilter = state.genreFilter === genreId ? 'all' : genreId;
+      state.highlightedBookId = null;
+      renderMainContent();
+    }
+
+    // Event Listeners
+    document.querySelectorAll('.nav-view-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        state.view = btn.dataset.view;
+        renderMainContent();
+      });
+    });
+
+    document.getElementById('mode-racks-btn').addEventListener('click', () => {
+      state.displayMode = 'racks';
+      document.getElementById('mode-racks-btn').className = 'rounded px-gutter-md py-gutter-xs font-label text-label-sm bg-light-primary text-light-on-primary';
+      document.getElementById('mode-covers-btn').className = 'rounded px-gutter-md py-gutter-xs font-label text-label-sm text-light-on-surface hover:bg-light-surface-container';
+      renderMainContent();
+    });
+
+    document.getElementById('mode-covers-btn').addEventListener('click', () => {
+      state.displayMode = 'covers';
+      document.getElementById('mode-covers-btn').className = 'rounded px-gutter-md py-gutter-xs font-label text-label-sm bg-light-primary text-light-on-primary';
+      document.getElementById('mode-racks-btn').className = 'rounded px-gutter-md py-gutter-xs font-label text-label-sm text-light-on-surface hover:bg-light-surface-container';
+      renderMainContent();
+    });
+
+    document.getElementById('catalog-search-form').addEventListener('submit', e => {
+      e.preventDefault();
+      state.view = 'racks';
+      state.searchQuery = document.getElementById('catalog-search-input').value;
+      renderMainContent();
+    });
+    document.getElementById('catalog-search-input').addEventListener('input', e => {
+      state.view = 'racks';
+      state.searchQuery = e.target.value;
+      renderMainContent();
+    });
+    document.getElementById('reset-filter-btn').addEventListener('click', () => {
+      state.genreFilter = 'all';
+      state.searchQuery = '';
+      document.getElementById('catalog-search-input').value = '';
+      renderMainContent();
+    });
+
+    document.getElementById('close-inspector-btn').addEventListener('click', () => document.getElementById('book-action-dialog').close());
+    document.getElementById('inspector-read-btn').addEventListener('click', () => openReader(activeInspectorBookId, state.progress[activeInspectorBookId] || state.bookmarks[activeInspectorBookId] || 1));
+    document.getElementById('inspector-locate-btn').addEventListener('click', () => locateBookOnRack(activeInspectorBookId));
+    document.getElementById('inspector-save-shelf-btn').addEventListener('click', () => {
+      if (!activeInspectorBookId) return;
+      if (state.myShelf.includes(activeInspectorBookId)) {
+        state.myShelf = state.myShelf.filter(id => id !== activeInspectorBookId);
+      } else {
+        state.myShelf.push(activeInspectorBookId);
+      }
+      document.getElementById('inspector-save-label').textContent = state.myShelf.includes(activeInspectorBookId) ? 'Saved' : 'Save';
+      saveState();
+      updateSidebarStatus();
+    });
+
+    document.getElementById('close-reader-btn').addEventListener('click', () => {
+      document.getElementById('book-reader-dialog').close();
+      renderMainContent();
+    });
+    document.getElementById('reader-toc-toggle').addEventListener('click', () => {
+      document.getElementById('reader-toc-panel').classList.toggle('hidden');
+    });
+    document.getElementById('reader-prev-btn').addEventListener('click', () => {
+      if (state.readerPage > 1) {
+        state.readerPage = Math.max(1, state.readerPage - 2);
+        renderReaderSpread('prev');
+      }
+    });
+    document.getElementById('reader-next-btn').addEventListener('click', () => {
+      const book = ALL_BOOKS.find(b => b.id === state.readerBookId);
+      if (book && state.readerPage + 2 <= book.pages) {
+        state.readerPage += 2;
+        renderReaderSpread('next');
+      }
+    });
+    document.getElementById('reader-jump-input').addEventListener('change', e => jumpToPage(e.target.value));
+    document.getElementById('reader-bookmark-btn').addEventListener('click', () => {
+      if (!state.readerBookId) return;
+      if (state.bookmarks[state.readerBookId] === state.readerPage) {
+        delete state.bookmarks[state.readerBookId];
+      } else {
+        state.bookmarks[state.readerBookId] = state.readerPage;
+      }
+      saveState();
+      updateReaderBookmarkButton();
+      updateSidebarStatus();
+    });
+    document.addEventListener('keydown', e => {
+      const dlg = document.getElementById('book-reader-dialog');
+      if (!dlg || !dlg.open) return;
+      if (['INPUT', 'TEXTAREA', 'SELECT'].includes(document.activeElement?.tagName)) return;
+      if (e.key === 'ArrowLeft') { e.preventDefault(); document.getElementById('reader-prev-btn').click(); }
+      if (e.key === 'ArrowRight') { e.preventDefault(); document.getElementById('reader-next-btn').click(); }
+    });
+
+    class GenZLibraryBackend {
+      constructor() {
+        this.storageKey = 'shelfie_conservatory_v1';
+        this.dbName = 'genz_library_db';
+      }
+      async syncSession(payload) {
+        try { localStorage.setItem(this.storageKey, JSON.stringify(payload)); } catch (e) {}
+        if (!window.indexedDB) return { ok: true, engine: 'localStorage' };
+        return new Promise(resolve => {
+          try {
+            const req = indexedDB.open(this.dbName, 1);
+            req.onupgradeneeded = () => {
+              if (!req.result.objectStoreNames.contains('sessions')) req.result.createObjectStore('sessions');
+            };
+            req.onsuccess = () => {
+              const tx = req.result.transaction('sessions', 'readwrite');
+              tx.objectStore('sessions').put(payload, 'active_user');
+              tx.oncomplete = () => resolve({ ok: true, engine: 'indexedDB' });
+              tx.onerror = () => resolve({ ok: true, engine: 'localStorage' });
+            };
+            req.onerror = () => resolve({ ok: true, engine: 'localStorage' });
+          } catch (e) { resolve({ ok: true, engine: 'localStorage' }); }
+        });
+      }
+      async getCatalog(query = '') {
+        const q = query.trim().toLowerCase();
+        return ALL_BOOKS.filter(b => !q || b.title.toLowerCase().includes(q) || b.author.toLowerCase().includes(q) || b.rackName.toLowerCase().includes(q));
+      }
+      async getBookPage(bookId, pageNum) {
+        const book = ALL_BOOKS.find(b => b.id === bookId);
+        return book ? { book, page: pageNum, html: renderBookPageHTML(book, pageNum) } : null;
+      }
+    }
+    const libraryBackend = new GenZLibraryBackend();
+
+    function init3DScrollFinishing() {
+      let ticking = false;
+      let settleTimer = null;
+      const updateRackTilts = () => {
+        ticking = false;
+        const vh = window.innerHeight || 900;
+        document.querySelectorAll('.rack-scroll-3d').forEach(el => {
+          const rect = el.getBoundingClientRect();
+          const centerOffset = (rect.top + rect.height / 2 - vh / 2) / vh;
+          const tilt = Math.max(-2.2, Math.min(2.2, centerOffset * 2.4));
+          el.setAttribute('data-scroll-active', 'true');
+          el.style.setProperty('--scroll-tilt', `${tilt.toFixed(2)}deg`);
+        });
+        clearTimeout(settleTimer);
+        settleTimer = setTimeout(() => {
+          document.querySelectorAll('.rack-scroll-3d').forEach(el => el.removeAttribute('data-scroll-active'));
+        }, 240);
+      };
+      window.addEventListener('scroll', () => {
+        if (!ticking) {
+          ticking = true;
+          requestAnimationFrame(updateRackTilts);
+        }
+      }, { passive: true });
+    }
+
+    // Initial render & 3D scroll finishing
+    renderMainContent();
+    init3DScrollFinishing();
+    libraryBackend.syncSession({
+      myShelf: state.myShelf,
+      bookmarks: state.bookmarks,
+      progress: state.progress,
+      readerFontPx: state.readerFontPx,
+      readerZoom: state.readerZoom,
+      lastReadBookId: state.lastReadBookId
+    });
+  </script>
+
+
+</body></html>

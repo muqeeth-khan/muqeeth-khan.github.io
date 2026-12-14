@@ -6,6 +6,6 @@
 
   <p>The fastest path from prompt to production with Gemini.</p>
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+  <a href="https://images.stockcake.com/public/2/d/6/2d63ab3f-5e35-41f5-b705-d87dfb1e5cad/magical-library-dreams-stockcake.jpg">Start building</a>
 
 </div>
